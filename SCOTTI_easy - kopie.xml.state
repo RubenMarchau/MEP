@@ -1,0 +1,26 @@
+<itsabeastystatewerein version='2.0' sample='1000000'>
+<statenode id='tree'>((1[&amp;amp;type=0]:1.1817178901800818,0[&amp;amp;type=0]:0.18171789018008178)3[&amp;amp;type=0]:4.273289199930948,2[&amp;amp;type=1]:2.45500709011103)4[&amp;amp;type=1]:0.0</statenode>
+<statenode id='rate'>rate[1 1] (0.0,Infinity): 0.044208245547606995 </statenode>
+<statenode id='popSize'>popSize[1 1] (0.0,Infinity): 0.38880873659177 </statenode>
+<statenode id='numDemes'>numDemes[1 1] (2,4): 3 </statenode>
+<statenode id='mutationRate'>mutationRate[1 1] (0.0,Infinity): 2.83440787359057E-4 </statenode>
+<statenode id='hky.kappa'>hky.kappa[1 1] (0.0,Infinity): 0.3377270956875203 </statenode>
+<statenode id='hky.freq'>hky.freq[4 1] (-Infinity,Infinity): 0.24646509489097887 0.2790358297483271 0.27493337824081493 0.19956569711987876 </statenode>
+</itsabeastystatewerein>
+<!--
+{"operators":[
+{"id":"RateScaler","p":0.19353893339255682,"accept":4881,"reject":8453,"acceptFC":4536,"rejectFC":8414,"rejectIv":0,"rejectOp":0},
+{"id":"PopSizeScaler","p":0.2231408613191588,"accept":4729,"reject":8331,"acceptFC":4345,"rejectFC":8274,"rejectIv":0,"rejectOp":0},
+{"id":"NumDemesScaler","p":"NaN","accept":9054,"reject":3943,"acceptFC":8740,"rejectFC":3838,"rejectIv":0,"rejectOp":0},
+{"id":"muRateScaler","p":0.2010736538285549,"accept":4946,"reject":8243,"acceptFC":4667,"rejectFC":8136,"rejectIv":0,"rejectOp":0},
+{"id":"kappaScaler","p":0.23543524998911466,"accept":588,"reject":714,"acceptFC":547,"rejectFC":709,"rejectIv":0,"rejectOp":0},
+{"id":"freqExchanger","p":0.08802284486775946,"accept":441,"reject":929,"acceptFC":419,"rejectFC":922,"rejectIv":0,"rejectOp":0},
+{"id":"treeScaler.t","p":0.4408971629673078,"accept":6450,"reject":32847,"acceptFC":6390,"rejectFC":31607,"rejectIv":8552,"rejectOp":8552},
+{"id":"treeRootScaler.t","p":0.430390174754899,"accept":7214,"reject":31935,"acceptFC":7148,"rejectFC":30787,"rejectIv":8035,"rejectOp":8035},
+{"id":"UniformOperator.t","p":"NaN","accept":128594,"reject":266010,"acceptFC":126795,"rejectFC":255230,"rejectIv":0,"rejectOp":0},
+{"id":"SubtreeSlide.t","p":3.3808772121266077,"accept":32922,"reject":163770,"acceptFC":32249,"rejectFC":158239,"rejectIv":79998,"rejectOp":79998},
+{"id":"narrow.t","p":"NaN","accept":2154,"reject":194580,"acceptFC":2154,"rejectFC":188325,"rejectIv":187127,"rejectOp":187127},
+{"id":"wide.t","p":"NaN","accept":114,"reject":39224,"acceptFC":114,"rejectFC":37969,"rejectIv":38746,"rejectOp":38746},
+{"id":"WilsonBalding.t","p":"NaN","accept":41,"reject":38894,"acceptFC":41,"rejectFC":37692,"rejectIv":34141,"rejectOp":34141}
+]}
+-->
