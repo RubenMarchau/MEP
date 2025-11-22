@@ -1,0 +1,35 @@
+Starting JUNIPER at Sat Nov 22 15:06:46 CET 2025
+
+R version 4.3.3 (2024-02-29) -- "Angel Food Cake"
+Copyright (C) 2024 The R Foundation for Statistical Computing
+Platform: x86_64-conda-linux-gnu (64-bit)
+
+R is free software and comes with ABSOLUTELY NO WARRANTY.
+You are welcome to redistribute it under certain conditions.
+Type 'license()' or 'licence()' for distribution details.
+
+R is a collaborative project with many contributors.
+Type 'contributors()' for more information and
+'citation()' on how to cite R or R packages in publications.
+
+Type 'demo()' for some demos, 'help()' for on-line help, or
+'help.start()' for an HTML browser interface to help.
+Type 'q()' to quit R.
+
+> library(juniper0)
+> 
+> # PATH TO YOUR INPUT DATA (update if needed)
+> input_dir <- "/tudelft.net/staff-umbrella/OutbreakReconstruction/MEP/juniper"
+> setwd(input_dir)
+> 
+> init <- juniper0::initialize() 
+================================================================================
+================================================================================
+> results <- run_mcmc(init) 
+> res_summary <- summarize(results)
+> 
+> saveRDS(results, file="juniper_results.rds")
+> saveRDS(res_summary, file="juniper_summary.rds")
+> 
+> 
+Finished JUNIPER at Sat Nov 22 15:11:16 CET 2025
