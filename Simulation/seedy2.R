@@ -3,8 +3,6 @@ library(rentrez)
 library(Biostrings)
 library(adegenet)
 
-?simulateoutbreak()
-
 hcv_fasta <- entrez_fetch(
   db = "nuccore",
   id = "NC_004102.1",
@@ -21,8 +19,8 @@ hcv_numeric <- nt_map[strsplit(hcv_seq, "")[[1]]]
 samplesize = 3000
 iterations = 4
 
-mainDir = "C:/Users/ruben/OneDrive - Delft University of Technology/Documenten/Nanobiology 6/MEP_loc/Data/Sim/seedy_sim/"
-subDir = "sim_blabla"
+mainDir = "check"
+subDir = "test_sim"
 
 if (file.exists(subDir)){
   setwd(file.path(mainDir, subDir))
@@ -63,13 +61,10 @@ for (i in 0:iterations+1) {
   length(dna_data)
   
   nuc_data <- W$nuc
-  nuc_data
   
   libstrains <- W$librstrains
-  libstrains
   
   end_time <- W$endtime
-  end_time
   
   con <- file(sprintf("outbreak_%s.fasta", i), "w")
   
