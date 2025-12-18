@@ -1,7 +1,5 @@
 
 
-
-
 def ask(prompt, default=None):
     # ask user for input, show default if provided
     if default:
@@ -21,7 +19,7 @@ cpus = ask("Number of CPUs", "4")
 memory = ask("Memory (e.g. 32G)", "32G")
 
 slurm_filename = ask("Name of the slurm batch file", "run_juniper.sh")
-input_dir = ask("Path to your input_data folder", 
+input_dir = ask("Path to your input_data folder",
                 "/tudelft.net/staff-umbrella/OutbreakReconstruction/MEP/juniper")
 output_file = ask("Output RDS file name", "juniper_results.rds")
 
