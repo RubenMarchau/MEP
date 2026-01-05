@@ -40,7 +40,7 @@ for (i in 0:iterations+1) {
     inf.rate = 0.0003,        
     rem.rate = 0.0002,   
     
-    mut.rate = 1e-6,         
+    mut.rate = 1e-3,         
     inoc.size = 5,   
     equi.pop = 3000,
     
