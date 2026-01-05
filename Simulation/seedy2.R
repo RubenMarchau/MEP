@@ -31,13 +31,18 @@ if (!dir.exists(outDir)) {
 setwd(outDir)
 
 
-for (i in 0:iterations+1) {
+for (k in seq_len(iterations)) {
+
+  outbreakDir <- file.path(outDir, paste0("outbreak", k))
+  if (!dir.exists(outbreakDir)) {
+    dir.create(outbreakDir)
+  }  
 
   W <- simulateoutbreak(
-    init.sus = 10, 
+    init.sus = 5, 
     init.inf = 1,  
     
-    inf.rate = 0.0003,        
+    inf.rate = 0.001,        
     rem.rate = 0.0002,   
     
     mut.rate = 1e-3,         
@@ -49,15 +54,15 @@ for (i in 0:iterations+1) {
     samp.freq = 1,  
     
     full = TRUE,
-    mincases = 10,
+    mincases = 5,
     ref.strain = hcv_numeric
   )
   
   sampledata <- W$sampledata
-  write.csv(sampledata, sprintf("sample_data_%s.csv", i) , row.names = FALSE)
+  write.csv(sampledata, file.path(outbreakDir, sprintf("sample_data_%s.csv", k)) , row.names = FALSE)
   
   epidata <- W$epidata
-  write.csv(epidata, sprintf("epidata_%s.csv", i), row.names = FALSE)
+  write.csv(epidata, file.path(outbreakDir, sprintf("epidata_%s.csv", k)), row.names = FALSE)
   
   dna_data <- W$libr
   length(dna_data)
@@ -68,7 +73,8 @@ for (i in 0:iterations+1) {
   
   end_time <- W$endtime
   
-  con <- file(sprintf("outbreak_%s.fasta", i), "w")
+  fasta_file <- file.path(outbreakDir, sprintf("outbreak_%d.fasta", k))
+  con <- file(fasta_file, "w")
   
   for (h in seq_along(W$obs.strain)) {
     
