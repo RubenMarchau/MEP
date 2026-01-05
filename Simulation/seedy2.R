@@ -17,17 +17,19 @@ nt_map <- c(A=1, C=2, G=3, T=4)
 hcv_numeric <- nt_map[strsplit(hcv_seq, "")[[1]]]
 
 samplesize = 3000
-iterations = 4
+iterations = 3
 
-mainDir = "check"
+mainDir = "/work/MEP/Simulation/check"
 subDir = "test_sim"
 
-if (file.exists(subDir)){
-  setwd(file.path(mainDir, subDir))
-} else {
-  dir.create(file.path(mainDir, subDir))
-  setwd(file.path(mainDir, subDir))
+outDir <- file.path(mainDir, subDir)
+
+if (!dir.exists(outDir)) {
+  dir.create(outDir, recursive = TRUE)
 }
+
+setwd(outDir)
+
 
 for (i in 0:iterations+1) {
 
@@ -38,7 +40,7 @@ for (i in 0:iterations+1) {
     inf.rate = 0.0003,        
     rem.rate = 0.0002,   
     
-    mut.rate = 1e-3,         
+    mut.rate = 1e-6,         
     inoc.size = 5,   
     equi.pop = 3000,
     
