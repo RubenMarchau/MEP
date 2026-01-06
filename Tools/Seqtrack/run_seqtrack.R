@@ -7,7 +7,7 @@ library(adegenet)
 
 args <- commandArgs(trailingOnly = TRUE)
 
-if (length(args)) != 2) {
+if (length(args) != 2) {
   stop("Wrong inputs, two are paths are required")
 }
 
