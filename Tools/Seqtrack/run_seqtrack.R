@@ -42,7 +42,7 @@ outbreak_dirs <- list.dirs(input_dir,
 # Loop over outbreaks
 # ---------------------------------------------------------
 for (ob_dir in outbreak_dirs) {
-  
+  outbreak_name <- basename(ob_dir)  
   message("Processing: ", basename(ob_dir))
   
   # --- locate metdata
@@ -80,7 +80,7 @@ for (ob_dir in outbreak_dirs) {
     stop("Consensus FASTA not found: ", fasta_file)
   }
   
-  dna <- fasta2DNAbin(dna_dir)
+  dna <- fasta2DNAbin(fasta_file)
   
   D <- dist.dna(dna, model="TN93")
   Dmat <- as.matrix(D)
