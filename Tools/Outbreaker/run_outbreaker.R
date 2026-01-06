@@ -82,7 +82,7 @@ for (ob_dir in outbreak_dirs) {
   names_vec <- meta$pID
   dates <- meta$sampletimes
   
-  dates_ordered <- order[(names_vec)]
+  dates_ordered <- dates[order(names_vec)]
   days <- as.numeric(dates_ordered - min(dates_ordered))
   
   fasta_file <- file.path(
@@ -115,5 +115,4 @@ for (ob_dir in outbreak_dirs) {
       paste0(outbreak_name, "_outbreaker.rds")
     )
   )
-  
-  }
+}
