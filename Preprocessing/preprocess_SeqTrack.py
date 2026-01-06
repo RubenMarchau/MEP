@@ -1,8 +1,9 @@
+import sys
+import re
 from collections import Counter, defaultdict
 from Bio import SeqIO
 import numpy as np
 from pathlib import Path
-import re
 
 def consensus_per_host_fasta(fasta_path, output_path):
     hosts = defaultdict(list)
@@ -60,30 +61,53 @@ def consensus_from_sequences(sequences, freqs):
 
     return "".join(consensus)
 
-base_dir = Path(__file__).resolve().parent / "test_sim"
-print(base_dir)
 
-for i, outbreak_folder in enumerate(base_dir.iterdir()):
-    if not outbreak_folder.is_dir():
-        continue
+def main(input_root):
 
-    m = re.search(r"outbreak(\d+)", outbreak_folder.name)
-    if m is None:
-        print(f"Skipping {outbreak_folder.name}: cannot extract index")
-        continue
 
-    idx = m.group(1)
+    base_dir = Path(input_root).resolve()
 
-    input_fasta = outbreak_folder / f"outbreak_{idx}.fasta"
-    seqtrack_dir = outbreak_folder / "seqtrack"
-    output_fasta = seqtrack_dir / "consensus_per_host.fasta"
+    if not base_dir.exists():
+        sys.exit(f"ERROR: directory does not exist: {base_dir}")
 
-    if not input_fasta.exists():
-        print(f"Skipping {outbreak_folder.name}: no input FASTA")
-        continue
+    print(f"Processing outbreaks are in {base_dir}")
 
-    seqtrack_dir.mkdir(exist_ok=True)
+    for outbreak_folder in (base_dir.iterdir()):
+        if not outbreak_folder.is_dir():
+            continue
 
-    consensus_per_host_fasta(input_fasta, output_fasta)
+        m = re.search(r"outbreak(\d+)", outbreak_folder.name)
+        if m is None:
+            print(f"Skipping {outbreak_folder.name}: cannot extract index")
+            continue
 
-    
+        idx = m.group(1)
+
+        input_fasta = outbreak_folder / f"outbreak_{idx}.fasta"
+
+        if not input_fasta.exists():
+            print(f"Skipping {outbreak_folder.name}: missing {input_fasta.name}")
+            continue
+
+        seqtrack_dir = outbreak_folder / "seqtrack"
+        output_fasta = seqtrack_dir / "consensus_per_host.fasta"
+
+        if not input_fasta.exists():
+            print(f"Skipping {outbreak_folder.name}: no input FASTA")
+            continue
+
+        seqtrack_dir.mkdir(exist_ok=True)
+
+        consensus_per_host_fasta(input_fasta, output_fasta)
+
+        print(f"{outbreak_folder.name}: wrote {output_fasta}", flush=True)
+        
+
+if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        sys.exit(
+            "Usage:\n"
+            "  python preprocess_SeqTrack.py /path/to/test_sim"
+        )
+
+    main(sys.argv[1])
