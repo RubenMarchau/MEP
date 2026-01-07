@@ -18,9 +18,6 @@ if (length(args) != 2) {
 input_dir  <- args[1]
 output_dir <- args[2]
 
-input_dir <- "C:/Users/ruben/OneDrive - Delft University of Technology/Bureaublad/GitHub/MEP/Simulation/check/test_sim2"
-output_dir <- "C:/Users/ruben/OneDrive - Delft University of Technology/Bureaublad/GitHub/MEP/Output"
-
 if (!dir.exists(input_dir)) {
   stop("Input directory does not exist: ", input_dir)
 }
@@ -84,9 +81,7 @@ for (ob_dir in outbreak_dirs[1]) {
   meta$pID <- as.integer(meta$pID)
   meta <- meta[order(meta$pID), ]
   
-  dates <- as.Date(meta$sampletimes)
-  days <- as.integer(dates - min(dates)) + 1
-
+  days <- as.integer(meta$sampletimes) + 1
 
   w_dens <- dgamma(1:30, shape = 2, scale = 1)
   w_dens <- w_dens / sum(w_dens)
