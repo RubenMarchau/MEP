@@ -1,5 +1,6 @@
 library(ape)
 library(outbreaker2)
+library(adegenet)
 
 
 # -------------------------------------------------
@@ -16,6 +17,9 @@ if (length(args) != 2) {
 
 input_dir  <- args[1]
 output_dir <- args[2]
+
+input_dir <- "C:/Users/ruben/OneDrive - Delft University of Technology/Bureaublad/GitHub/MEP/Simulation/check/test_sim"
+output_dir <- "C:/Users/ruben/OneDrive - Delft University of Technology/Bureaublad/GitHub/MEP/Output"
 
 if (!dir.exists(input_dir)) {
   stop("Input directory does not exist: ", input_dir)
@@ -50,19 +54,18 @@ if (length(outbreak_dirs) == 0) {
 # -------------------------------------------------
 # Fixed model components
 # -------------------------------------------------
-w <- dgamma(0:30, shape = 2, scale = 2)
 
 config <- create_config(
-  n_iter = 50000,
-  sample_every = 50,
+  n_iter = 1000,
+  sample_every = 1,
   init_tree = "seqTrack",
-  init_mu = (1e-3) / 3
+  init_mu = (1e-6)
 )
 
 # -------------------------------------------------
 # Loop over outbreaks
 # -------------------------------------------------
-for (ob_dir in outbreak_dirs) {
+for (ob_dir in outbreak_dirs[1]) {
   
   outbreak_name <- basename(ob_dir)
   message("Processing: ", outbreak_name)
@@ -78,13 +81,15 @@ for (ob_dir in outbreak_dirs) {
   }
   
   meta <- read.csv(meta_file)
+  meta$pID <- as.integer(meta$pID)
+  meta <- meta[order(meta$pID), ]
   
-  names_vec <- meta$pID
-  dates <- meta$sampletimes
+  dates <- as.Date(meta$sampletimes)
+  days <- as.integer(dates - min(dates)) + 1
   
-  dates_ordered <- dates[order(names_vec)]
-  days <- as.numeric(dates_ordered - min(dates_ordered))
-  
+  w_dens <- dgamma(1:30, shape = 2, scale = 1)
+  w_dens <- w_dens / sum(w_dens)
+
   fasta_file <- file.path(
     ob_dir,
     "seqtrack",
@@ -97,13 +102,12 @@ for (ob_dir in outbreak_dirs) {
   
   dna <- fasta2DNAbin(fasta_file)
   
-  rownames(dna) <- paste0("host", sort(names_vec), "_consensus")
-  names(days) = rownames(dna)
+  names(days) <- rownames(dna)
   
   data <- outbreaker_data(
     dna = dna,
     dates = days,
-    w_dens = w
+    w_dens = w_dens
   )
   
   res <- outbreaker(data, config)
