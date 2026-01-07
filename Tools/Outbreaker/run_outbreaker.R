@@ -1,6 +1,6 @@
 library(ape)
 library(outbreaker2)
-
+library(adegenet)
 
 # -------------------------------------------------
 # Get inputs
@@ -85,6 +85,13 @@ for (ob_dir in outbreak_dirs) {
   dates_ordered <- dates[order(names_vec)]
   days <- as.numeric(dates_ordered - min(dates_ordered))
   
+  t <- rank(dates_ordered) - 1
+
+  max_delay <- max(diff(sort(t)))
+
+  w_dens <- dgamma(0:max_delay, shape = 2, scale = 1)
+  w_dens <- w_dens / sum(w_dens)
+
   fasta_file <- file.path(
     ob_dir,
     "seqtrack",
@@ -103,7 +110,7 @@ for (ob_dir in outbreak_dirs) {
   data <- outbreaker_data(
     dna = dna,
     dates = days,
-    w_dens = w
+    w_dens = w_dens
   )
   
   res <- outbreaker(data, config)

@@ -17,10 +17,10 @@ nt_map <- c(A=1, C=2, G=3, T=4)
 hcv_numeric <- nt_map[strsplit(hcv_seq, "")[[1]]]
 
 samplesize = 3000
-iterations = 3
+iterations = 5
 
 mainDir = "/work/MEP/Simulation/check"
-subDir = "test_sim"
+subDir = "test_sim2"
 
 outDir <- file.path(mainDir, subDir)
 
@@ -39,13 +39,13 @@ for (k in seq_len(iterations)) {
   }  
 
   W <- simulateoutbreak(
-    init.sus = 5, 
+    init.sus = 100, 
     init.inf = 1,  
     
-    inf.rate = 0.001,        
+    inf.rate = 0.0003,        
     rem.rate = 0.0002,   
     
-    mut.rate = 1e-3,         
+    mut.rate = 1e-4,         
     inoc.size = 5,   
     equi.pop = 3000,
     
@@ -54,7 +54,7 @@ for (k in seq_len(iterations)) {
     samp.freq = 1,  
     
     full = TRUE,
-    mincases = 5,
+    mincases = 20,
     ref.strain = hcv_numeric
   )
   
