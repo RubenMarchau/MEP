@@ -1,10 +1,7 @@
 library(ape)
 library(outbreaker2)
 library(adegenet)
-<<<<<<< HEAD
-=======
 
->>>>>>> 60ca972e5eafc0f853d3cd8b0f7bd65147f07926
 
 # -------------------------------------------------
 # Get inputs
@@ -21,7 +18,7 @@ if (length(args) != 2) {
 input_dir  <- args[1]
 output_dir <- args[2]
 
-input_dir <- "C:/Users/ruben/OneDrive - Delft University of Technology/Bureaublad/GitHub/MEP/Simulation/check/test_sim"
+input_dir <- "C:/Users/ruben/OneDrive - Delft University of Technology/Bureaublad/GitHub/MEP/Simulation/check/test_sim2"
 output_dir <- "C:/Users/ruben/OneDrive - Delft University of Technology/Bureaublad/GitHub/MEP/Output"
 
 if (!dir.exists(input_dir)) {
@@ -89,16 +86,9 @@ for (ob_dir in outbreak_dirs[1]) {
   
   dates <- as.Date(meta$sampletimes)
   days <- as.integer(dates - min(dates)) + 1
-  
-<<<<<<< HEAD
-  t <- rank(dates_ordered) - 1
 
-  max_delay <- max(diff(sort(t)))
 
-  w_dens <- dgamma(0:max_delay, shape = 2, scale = 1)
-=======
   w_dens <- dgamma(1:30, shape = 2, scale = 1)
->>>>>>> 60ca972e5eafc0f853d3cd8b0f7bd65147f07926
   w_dens <- w_dens / sum(w_dens)
 
   fasta_file <- file.path(
