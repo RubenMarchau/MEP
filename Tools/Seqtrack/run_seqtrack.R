@@ -87,7 +87,7 @@ for (ob_dir in outbreak_dirs) {
   D_mat <- as.matrix(D)
 
   # --- seqTrack ----
-  res <- seqTrack(Dmat, host_names, dates_posix)
+  res <- seqTrack(D_mat, host_names, dates_posix)
 
   res <- data.frame(res)
 
