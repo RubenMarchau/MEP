@@ -91,7 +91,11 @@ for (k in seq_len(iterations)) {
 
     sampleID <- unique(W$obs.strain[[h]])
 
+<<<<<<< HEAD
     pID <- sampledata$pID[h]
+=======
+    pID <- sampledata[h, 1]
+>>>>>>> 7ec5c878a3dae510671b28f9dfedeb565aa6607e
 
     counts <- W$obs.freq[[h]]
     total_freq <- sum(counts)
