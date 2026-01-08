@@ -45,7 +45,7 @@ for (k in seq_len(iterations)) {
     inf.rate = 0.0003,
     rem.rate = 0.0002,
 
-    mut.rate = 1e-3,
+    mut.rate = 1e-5,
     inoc.size = 5,
     equi.pop = 3000,
 
