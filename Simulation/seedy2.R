@@ -3,6 +3,19 @@ library(rentrez)
 library(Biostrings)
 library(adegenet)
 
+args <- commandArgs(trailingOnly = TRUE)
+
+if (length(args) != 1) {
+  stop(
+    "Usage: Rscript seedy2.R <output_dir>",
+    call. = FALSE
+  )
+}
+
+mainDir <- args[1]
+subDir <- "test_sim3"
+outDir <- file.path(mainDir, subDir)
+
 hcv_fasta <- entrez_fetch(
   db = "nuccore",
   id = "NC_004102.1",
@@ -18,11 +31,6 @@ hcv_numeric <- nt_map[strsplit(hcv_seq, "")[[1]]]
 
 samplesize <- 3000
 iterations <- 5
-
-mainDir <- "/work/MEP/Simulation/check"
-subDir <- "test_sim2"
-
-outDir <- file.path(mainDir, subDir)
 
 if (!dir.exists(outDir)) {
   dir.create(outDir, recursive = TRUE)
