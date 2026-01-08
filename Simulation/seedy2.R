@@ -13,7 +13,7 @@ if (length(args) != 1) {
 }
 
 mainDir <- args[1]
-subDir <- "test_sim3"
+subDir <- "test_sim4"
 outDir <- file.path(mainDir, subDir)
 
 hcv_fasta <- entrez_fetch(
@@ -30,7 +30,7 @@ nt_map <- c(A = 1, C = 2, G = 3, T = 4)
 hcv_numeric <- nt_map[strsplit(hcv_seq, "")[[1]]]
 
 samplesize <- 3000
-iterations <- 5
+iterations <- 1
 
 if (!dir.exists(outDir)) {
   dir.create(outDir, recursive = TRUE)
@@ -50,11 +50,11 @@ for (k in seq_len(iterations)) {
     init.sus = 100,
     init.inf = 1,
 
-    inf.rate = 0.0003,
+    inf.rate = 0.0002,
     rem.rate = 0.0002,
 
-    mut.rate = 1e-5,
-    inoc.size = 5,
+    mut.rate = 1e-3,
+    inoc.size = 10,
     equi.pop = 3000,
 
     samples.per.time = samplesize,
