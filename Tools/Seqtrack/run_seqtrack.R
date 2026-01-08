@@ -73,8 +73,8 @@ for (ob_dir in outbreak_dirs) {
   # --- retrieve sequences and create distance matrix ---
   fasta_file <- file.path(
     ob_dir,
-    "seqtrack",
-    "consensus_per_host.fasta"
+    "input_data",
+    "aligned.fasta"
   )
 
   if (!file.exists(fasta_file)) {
@@ -89,7 +89,7 @@ for (ob_dir in outbreak_dirs) {
   # --- seqTrack ----
   res <- seqTrack(Dmat, host_names, dates_posix)
 
-  res = data.frame(res)
+  res <- data.frame(res)
 
   # --- store output ----
 

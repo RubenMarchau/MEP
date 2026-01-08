@@ -63,24 +63,24 @@ config <- create_config(
 # Loop over outbreaks
 # -------------------------------------------------
 for (ob_dir in outbreak_dirs[1]) {
-  
+
   outbreak_name <- basename(ob_dir)
   message("Processing: ", outbreak_name)
-  
+
   meta_file <- list.files(
     ob_dir,
     pattern = "^sample_data_.*\\.csv$",
     full.names = TRUE
   )
-  
+
   if (length(meta_file) != 1) {
     stop("Expected exactly one metadata file in ", ob_dir)
   }
-  
+
   meta <- read.csv(meta_file)
   meta$pID <- as.integer(meta$pID)
   meta <- meta[order(meta$pID), ]
-  
+
   days <- as.integer(meta$sampletimes) + 1
 
   w_dens <- dgamma(1:30, shape = 2, scale = 1)
@@ -88,26 +88,26 @@ for (ob_dir in outbreak_dirs[1]) {
 
   fasta_file <- file.path(
     ob_dir,
-    "seqtrack",
-    "consensus_per_host.fasta"
+    "input_data",
+    "aligned.fasta"
   )
-  
+
   if (!file.exists(fasta_file)) {
     stop("FASTA not found: ", fasta_file)
   }
-  
+
   dna <- fasta2DNAbin(fasta_file)
-  
+
   names(days) <- rownames(dna)
-  
+
   data <- outbreaker_data(
     dna = dna,
     dates = days,
     w_dens = w_dens
   )
-  
+
   res <- outbreaker(data, config)
-  
+
   saveRDS(
     res,
     file = file.path(

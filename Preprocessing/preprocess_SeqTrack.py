@@ -64,7 +64,6 @@ def consensus_from_sequences(sequences, freqs):
 
 def main(input_root):
 
-
     base_dir = Path(input_root).resolve()
 
     if not base_dir.exists():
@@ -89,8 +88,8 @@ def main(input_root):
             print(f"Skipping {outbreak_folder.name}: missing {input_fasta.name}")
             continue
 
-        seqtrack_dir = outbreak_folder / "seqtrack"
-        output_fasta = seqtrack_dir / "consensus_per_host.fasta"
+        seqtrack_dir = outbreak_folder / "input_data"
+        output_fasta = seqtrack_dir / "aligned.fasta"
 
         if not input_fasta.exists():
             print(f"Skipping {outbreak_folder.name}: no input FASTA")
@@ -100,8 +99,7 @@ def main(input_root):
 
         consensus_per_host_fasta(input_fasta, output_fasta)
 
-        print(f"{outbreak_folder.name}: wrote {output_fasta}", flush=True)
-        
+        print(f"{outbreak_folder.name}: wrote {output_fasta}", flush=True)       
 
 if __name__ == "__main__":
     if len(sys.argv) != 2:
