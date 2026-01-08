@@ -79,7 +79,6 @@ for (ob_dir in outbreak_dirs[1]) {
 
   meta <- read.csv(meta_file)
   meta$pID <- as.integer(meta$pID)
-  meta <- meta[order(meta$pID), ]
 
   days <- as.integer(meta$sampletimes) + 1
 
