@@ -61,12 +61,15 @@ for (ob_dir in outbreak_dirs) {
 
   # --- retrieve names and days data from table ---
   names <- meta$pID
-  host_names <- paste0("host", sort(names), "_consensus")
+  host_names <- paste0("host", names, "_consensus")
 
   dates <- meta$sampletimes
-  dates_ordered <- dates[order(names)]
+
+  steps_per_day <- 3
+  dates <- dates / 3
+
   dates_posix <- as.POSIXct(
-    dates_ordered * 86400,
+    dates * 86400,
     origin = "1970-01-01"
   )
 
