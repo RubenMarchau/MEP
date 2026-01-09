@@ -1,0 +1,37 @@
+##fileformat=VCFv4.2
+##contig=<ID=host1_consensus,length=9646>
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+host1_consensus	37	.	T	G	.	PASS	AF=0.001336;DP=3000;AC=4
+host1_consensus	191	.	T	G	.	PASS	AF=0.000668;DP=3000;AC=2
+host1_consensus	532	.	A	C	.	PASS	AF=0.025376;DP=3000;AC=76
+host1_consensus	989	.	G	A	.	PASS	AF=0.008013;DP=3000;AC=24
+host1_consensus	1031	.	T	C	.	PASS	AF=0.001336;DP=3000;AC=4
+host1_consensus	1171	.	T	A	.	PASS	AF=0.082805;DP=3000;AC=248
+host1_consensus	1360	.	T	C	.	PASS	AF=0.001336;DP=3000;AC=4
+host1_consensus	1407	.	A	T	.	PASS	AF=0.006678;DP=3000;AC=20
+host1_consensus	1612	.	G	C	.	PASS	AF=0.002003;DP=3000;AC=6
+host1_consensus	1638	.	A	T	.	PASS	AF=0.003339;DP=3000;AC=10
+host1_consensus	1687	.	A	T	.	PASS	AF=0.000334;DP=3000;AC=1
+host1_consensus	1792	.	A	G	.	PASS	AF=0.010017;DP=3000;AC=30
+host1_consensus	1949	.	A	T	.	PASS	AF=0.019366;DP=3000;AC=58
+host1_consensus	2034	.	G	T	.	PASS	AF=0.002671;DP=3000;AC=8
+host1_consensus	2543	.	A	C	.	PASS	AF=0.038731;DP=3000;AC=116
+host1_consensus	2720	.	G	T	.	PASS	AF=0.069449;DP=3000;AC=208
+host1_consensus	2725	.	A	G	.	PASS	AF=0.002671;DP=3000;AC=8
+host1_consensus	3723	.	T	A	.	PASS	AF=0.007346;DP=3000;AC=22
+host1_consensus	4850	.	C	T	.	PASS	AF=0.001336;DP=3000;AC=4
+host1_consensus	5275	.	T	A	.	PASS	AF=0.004674;DP=3000;AC=14
+host1_consensus	5513	.	A	C	.	PASS	AF=0.000668;DP=3000;AC=2
+host1_consensus	5639	.	G	C	.	PASS	AF=0.025376;DP=3000;AC=76
+host1_consensus	5682	.	A	T	.	PASS	AF=0.018030;DP=3000;AC=54
+host1_consensus	5841	.	T	G	.	PASS	AF=0.001336;DP=3000;AC=4
+host1_consensus	6139	.	C	G	.	PASS	AF=0.000334;DP=3000;AC=1
+host1_consensus	6656	.	G	T	.	PASS	AF=0.000668;DP=3000;AC=2
+host1_consensus	6983	.	T	A	.	PASS	AF=0.089482;DP=3000;AC=268
+host1_consensus	8208	.	T	C	.	PASS	AF=0.006678;DP=3000;AC=20
+host1_consensus	8223	.	T	A	.	PASS	AF=0.018030;DP=3000;AC=54
+host1_consensus	8515	.	A	G	.	PASS	AF=0.000334;DP=3000;AC=1
+host1_consensus	8783	.	C	G	.	PASS	AF=0.000668;DP=3000;AC=2
+host1_consensus	9140	.	A	C	.	PASS	AF=0.042738;DP=3000;AC=128
+host1_consensus	9289	.	G	T	.	PASS	AF=0.004007;DP=3000;AC=12
+host1_consensus	9639	.	G	T	.	PASS	AF=0.007346;DP=3000;AC=22
