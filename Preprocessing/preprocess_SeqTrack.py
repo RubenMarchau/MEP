@@ -5,6 +5,7 @@ from Bio import SeqIO
 import numpy as np
 from pathlib import Path
 
+
 def consensus_per_host_fasta(fasta_path, output_path):
     hosts = defaultdict(list)
 
@@ -27,6 +28,7 @@ def consensus_per_host_fasta(fasta_path, output_path):
 
             f.write(f">{host}_consensus\n")
             f.write(consensus + "\n")
+
 
 def consensus_from_sequences(sequences, freqs):
     if len(sequences) == 0:
@@ -56,6 +58,9 @@ def consensus_from_sequences(sequences, freqs):
                 counts[2] += freqs[j]
             elif seq[i] == "T":
                 counts[3] += freqs[j]
+
+        # include a insert function
+
 
         consensus.append(nucs[np.argmax(counts)])
 
