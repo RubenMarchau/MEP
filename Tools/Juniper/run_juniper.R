@@ -26,10 +26,6 @@ if (!dir.exists(juniper_out_dir)) {
   dir.create(juniper_out_dir)
 }
 
-input_dir <- "C:\Users\ruben\OneDrive - Delft University of Technology\Bureaublad\GitHub\MEP\Simulation\check\test_sim3"
-output_dir <- "C:\Users\ruben\OneDrive - Delft University of Technology\Bureaublad\GitHub\MEP\Output"
-
-
 # ---------------------------------------------------------
 # Store outbreak directories
 # ---------------------------------------------------------
