@@ -31,11 +31,11 @@ def read_fasta(fasta_path):
 def get_freq(header):
     # function that retrieves freq from fasta header
 
-    match = re.search(r"freq[=:]([0-9]*\.?[0-9]+)", header)
+    match = header.split("freq")
     if match is None:
         raise ValueError(f"No frequency found in header: {header}")
-    
-    return float(match.group(1))
+
+    return float(match[-1])
 
 
 def create_metadata(outbreak_dir):
@@ -109,7 +109,7 @@ def collect_host_sequences(metadata_path, outbreak_fasta_path):
             if re.search(pattern, header):
                 host_sequences[sample_name].append((seq, freq))
                 break
-    
+
     return host_sequences
 
 
@@ -131,8 +131,8 @@ def call_variants(reference, sequences_with_freqs):
         for seq, freq in sequences_with_freqs:
             base = seq[pos]
             if base != ref and base in "ACGT":
-                alt_weights[base] = alt_weights.get(base, 0,0) + freq
-        
+                alt_weights[base] = alt_weights.get(base, 0.0) + freq
+
         if not alt_weights:
             continue
 
@@ -144,7 +144,7 @@ def call_variants(reference, sequences_with_freqs):
     return variants
 
 
-def write_lofreq_vcf(filename, reference, variants, sample_name, depth):
+def write_lofreq_vcf(filename, reference, variants, sample_name, depth=3000):
     with open(filename, "w") as f:
         # Header
         f.write("##fileformat=VCFv4.2\n")
@@ -153,7 +153,7 @@ def write_lofreq_vcf(filename, reference, variants, sample_name, depth):
 
         for pos, ref, alt, alt_weight in variants:
             af = alt_weight    # allele frequency
-            alt_count = int(round(af*depth))
+            alt_count = int(af*depth)
             info = f"AF={af:.6f};DP={depth};AC={alt_count}"
             f.write(f"{sample_name}\t{pos}\t.\t{ref}\t{alt}\t.\tPASS\t{info}\n")
 
@@ -183,12 +183,10 @@ def get_vcf_files(outbreak_path):
     # --- generate VCF per host ---
     for host, seqs_with_freqs in host_sequences.items():
 
-        print(host, references)
+        reference = references[host]
 
         if not seqs_with_freqs:
             raise RuntimeError(f"No sequences found for {host}")
-
-        depth = sum(freq for _, freq in seqs_with_freqs)
 
         variants = call_variants(reference, seqs_with_freqs)
 
@@ -199,7 +197,6 @@ def get_vcf_files(outbreak_path):
             reference=reference,
             variants=variants,
             sample_name=host,
-            depth=depth
         )
 
         print(f"VCF written: {vcf_path}", flush=True)
