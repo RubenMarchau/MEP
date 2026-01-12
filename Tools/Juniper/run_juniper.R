@@ -47,7 +47,7 @@ for (ob_dir in outbreak_dirs) {
   saveRDS(
     res,
     file = file.path(
-      output_dir,
+      juniper_out_dir,
       paste0(outbreak_name, "_juniper.rds")
     )
   )  
