@@ -30,7 +30,7 @@ nt_map <- c(A = 1, C = 2, G = 3, T = 4)
 hcv_numeric <- nt_map[strsplit(hcv_seq, "")[[1]]]
 
 samplesize <- 3000
-iterations <- 1
+iterations <- 5
 
 if (!dir.exists(outDir)) {
   dir.create(outDir, recursive = TRUE)
@@ -65,6 +65,9 @@ for (k in seq_len(iterations)) {
     mincases = 20,
     ref.strain = hcv_numeric
   )
+
+  ref_path <- file.path(outbreakDir, "ref_seq.fasta")
+  writeLines(hcv_fasta, ref_path)
 
   sampledata <- W$sampledata
   write.csv(sampledata,
