@@ -46,8 +46,11 @@ def split_up_reads_with_inputfile(outbreak_dir, phyloscanner_dir):
     for record in SeqIO.parse(fasta_path, "fasta"):
         for idx in ids:
             if record.id.startswith(f"host{idx}_"):
-                host_records[idx].append(record)
-                break
+                title = record.id
+                freq = float(title.split("freq")[-1])
+                if freq > 0.1:
+                    host_records[idx].append(record)
+                    break
 
     for idx, records in host_records.items():
         SeqIO.write(records, ids_to_fasta[idx], "fasta")
