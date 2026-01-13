@@ -1,0 +1,32 @@
+##fileformat=VCFv4.2
+##contig=<ID=host77_consensus,length=9646>
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+host77_consensus	382	.	C	A	.	PASS	AF=0.001317;DP=3000;AC=3
+host77_consensus	831	.	T	A	.	PASS	AF=0.210734;DP=3000;AC=632
+host77_consensus	1071	.	A	T	.	PASS	AF=0.002634;DP=3000;AC=7
+host77_consensus	1168	.	C	A	.	PASS	AF=0.154099;DP=3000;AC=462
+host77_consensus	1629	.	C	G	.	PASS	AF=0.001317;DP=3000;AC=3
+host77_consensus	2063	.	G	A	.	PASS	AF=0.004610;DP=3000;AC=13
+host77_consensus	2651	.	G	T	.	PASS	AF=0.003951;DP=3000;AC=11
+host77_consensus	2862	.	T	A	.	PASS	AF=0.003293;DP=3000;AC=9
+host77_consensus	2894	.	A	C	.	PASS	AF=0.000659;DP=3000;AC=1
+host77_consensus	3258	.	A	C	.	PASS	AF=0.065196;DP=3000;AC=195
+host77_consensus	3731	.	T	A	.	PASS	AF=0.000329;DP=3000;AC=0
+host77_consensus	3949	.	A	T	.	PASS	AF=0.000659;DP=3000;AC=1
+host77_consensus	4120	.	A	C	.	PASS	AF=0.210734;DP=3000;AC=632
+host77_consensus	4496	.	A	G	.	PASS	AF=0.011854;DP=3000;AC=35
+host77_consensus	4507	.	G	C	.	PASS	AF=0.145538;DP=3000;AC=436
+host77_consensus	5307	.	C	G	.	PASS	AF=0.210734;DP=3000;AC=632
+host77_consensus	5469	.	G	T	.	PASS	AF=0.001976;DP=3000;AC=5
+host77_consensus	5763	.	A	C	.	PASS	AF=0.001317;DP=3000;AC=3
+host77_consensus	6561	.	A	G	.	PASS	AF=0.000659;DP=3000;AC=1
+host77_consensus	6675	.	T	G	.	PASS	AF=0.001317;DP=3000;AC=3
+host77_consensus	6901	.	G	C	.	PASS	AF=0.001317;DP=3000;AC=3
+host77_consensus	7223	.	A	C	.	PASS	AF=0.000329;DP=3000;AC=0
+host77_consensus	7236	.	G	C	.	PASS	AF=0.005268;DP=3000;AC=15
+host77_consensus	7400	.	A	C	.	PASS	AF=0.317089;DP=3000;AC=951
+host77_consensus	7904	.	T	G	.	PASS	AF=0.472176;DP=3000;AC=1416
+host77_consensus	8433	.	C	A	.	PASS	AF=0.002634;DP=3000;AC=7
+host77_consensus	9309	.	A	G	.	PASS	AF=0.000329;DP=3000;AC=0
+host77_consensus	9413	.	T	A	.	PASS	AF=0.001976;DP=3000;AC=5
+host77_consensus	9620	.	T	C	.	PASS	AF=0.005268;DP=3000;AC=15
