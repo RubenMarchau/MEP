@@ -40,7 +40,7 @@ for (ob_dir in outbreak_dirs) {
 
   setwd(file.path(ob_dir))
 
-  init = juniper0::initialize()
+  init <- juniper0::initialize()
 
   res <- juniper0::run_mcmc(init)
 
