@@ -30,7 +30,7 @@ nt_map <- c(A = 1, C = 2, G = 3, T = 4)
 hcv_numeric <- nt_map[strsplit(hcv_seq, "")[[1]]]
 
 samplesize <- 3000
-iterations <- 5
+iterations <- 3
 
 if (!dir.exists(outDir)) {
   dir.create(outDir, recursive = TRUE)
@@ -53,7 +53,7 @@ for (k in seq_len(iterations)) {
     inf.rate = 0.0002,
     rem.rate = 0.0002,
 
-    mut.rate = 1e-3,
+    mut.rate = 1e-4,
     inoc.size = 10,
     equi.pop = 3000,
 
@@ -62,7 +62,7 @@ for (k in seq_len(iterations)) {
     samp.freq = 1,
 
     full = TRUE,
-    mincases = 20,
+    mincases = 10,
     ref.strain = hcv_numeric
   )
 

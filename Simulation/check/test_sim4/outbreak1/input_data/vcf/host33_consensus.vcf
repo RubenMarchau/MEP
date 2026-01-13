@@ -1,19 +1,6 @@
 ##fileformat=VCFv4.2
 ##contig=<ID=host33_consensus,length=9646>
 #CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
-host33_consensus	431	.	A	G	.	PASS	AF=0.278311;DP=3000;AC=834
-host33_consensus	951	.	T	C	.	PASS	AF=0.385797;DP=3000;AC=1157
-host33_consensus	1026	.	T	A	.	PASS	AF=0.278311;DP=3000;AC=834
-host33_consensus	1219	.	T	A	.	PASS	AF=0.107486;DP=3000;AC=322
-host33_consensus	1667	.	A	G	.	PASS	AF=0.278311;DP=3000;AC=834
-host33_consensus	4620	.	C	A	.	PASS	AF=0.385797;DP=3000;AC=1157
-host33_consensus	4758	.	G	A	.	PASS	AF=0.000960;DP=3000;AC=2
-host33_consensus	6084	.	T	A	.	PASS	AF=0.210173;DP=3000;AC=630
-host33_consensus	6100	.	T	A	.	PASS	AF=0.107486;DP=3000;AC=322
-host33_consensus	6140	.	A	G	.	PASS	AF=0.003839;DP=3000;AC=11
-host33_consensus	6194	.	C	A	.	PASS	AF=0.107486;DP=3000;AC=322
-host33_consensus	6501	.	C	G	.	PASS	AF=0.000960;DP=3000;AC=2
-host33_consensus	7566	.	C	A	.	PASS	AF=0.001919;DP=3000;AC=5
-host33_consensus	7780	.	T	C	.	PASS	AF=0.104607;DP=3000;AC=313
-host33_consensus	7940	.	C	A	.	PASS	AF=0.278311;DP=3000;AC=834
-host33_consensus	8242	.	A	C	.	PASS	AF=0.278311;DP=3000;AC=834
+host33_consensus	639	.	A	T	.	PASS	AF=0.001296;DP=3000;AC=3
+host33_consensus	5211	.	A	C	.	PASS	AF=0.001296;DP=3000;AC=3
+host33_consensus	5814	.	G	A	.	PASS	AF=0.001944;DP=3000;AC=5
