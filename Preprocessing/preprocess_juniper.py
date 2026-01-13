@@ -45,10 +45,13 @@ def create_metadata(outbreak_dir):
 
     file_name_path = input_data_dir / "metadata.tsv"
 
-    sample_path = [
-        p for p in outbreak_dir.iterdir()
-        if p.is_file() and "sample_data" in p.name
-    ]
+    sample_path = list(outbreak_dir.glob("*sample_data*.csv"))
+
+    if len(sample_path) != 1:
+        raise FileNotFoundError(
+            f"Expected exactly one sample_data CSV in {outbreak_dir}, "
+            f"found {len(sample_path)}"
+        )
 
     sample_data = pd.read_csv(sample_path[0])
 
@@ -63,6 +66,7 @@ def create_metadata(outbreak_dir):
 
 
 def find_outbreak_fasta(outbreak_dir):
+
     outbreak_dir = Path(outbreak_dir)
 
     matches = [
@@ -145,6 +149,7 @@ def call_variants(reference, sequences_with_freqs):
 
 
 def write_lofreq_vcf(filename, reference, variants, sample_name, depth=3000):
+
     with open(filename, "w") as f:
         # Header
         f.write("##fileformat=VCFv4.2\n")
