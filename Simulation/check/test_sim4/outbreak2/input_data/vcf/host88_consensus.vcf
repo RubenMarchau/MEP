@@ -1,0 +1,7 @@
+##fileformat=VCFv4.2
+##contig=<ID=host88_consensus,length=9646>
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+host88_consensus	5799	.	A	G	.	PASS	AF=0.322297;DP=3000;AC=966
+host88_consensus	7454	.	A	T	.	PASS	AF=0.003378;DP=3000;AC=10
+host88_consensus	8731	.	A	T	.	PASS	AF=0.422973;DP=3000;AC=1268
+host88_consensus	9050	.	T	G	.	PASS	AF=0.001351;DP=3000;AC=4
