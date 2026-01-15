@@ -1,0 +1,12 @@
+host_70	S_host70	4276
+host_90	S_host90	6248
+host_1	S_host1	6964
+host_32	S_host32	9167
+host_67	S_host67	10757
+host_88	S_host88	10968
+host_39	S_host39	11211
+host_18	S_host18	12736
+host_63	S_host63	13388
+host_46	S_host46	13449
+host_30	S_host30	14273
+host_61	S_host61	15783
