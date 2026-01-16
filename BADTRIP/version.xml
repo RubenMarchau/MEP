@@ -1,0 +1,33 @@
+<package name="BADTRIP" version="2.0.0">
+  <depends on='BEAST.base' atleast='2.7.2'/>
+
+  <service type="beast.base.evolution.datatype.DataType">
+    <provider classname="badtrip.evolution.datatype.PoMoData"/>
+  </service>
+
+  <!--  services are available for external packages-->
+  <service type="beast.base.core.BEASTInterface">
+    <provider classname="badtrip.evolution.alignment.AlignmentPoMo"/>
+    <provider classname="badtrip.evolution.alignment.SequencePoMo"/>
+    <provider classname="badtrip.evolution.likelihood.BeagleTreeLikelihoodPoMo"/>
+    <provider classname="badtrip.evolution.likelihood.BeerLikelihoodCoreBasic"/>
+    <provider classname="badtrip.evolution.likelihood.BeerLikelihoodCorePoMo"/>
+    <provider classname="badtrip.evolution.likelihood.TreeLikelihoodPoMo"/>
+    <provider classname="badtrip.evolution.likelihood.TreeLikelihoodPoMoTransmission"/>
+    <provider classname="badtrip.evolution.likelihood.TreeLikelihoodPoMoTransmissionSlow"/>
+    <provider classname="badtrip.evolution.operators.ExchangeTransmission"/>
+    <provider classname="badtrip.evolution.operators.ParentChildExchange"/>
+    <provider classname="badtrip.evolution.operators.ScaleOperatorTransmission"/>
+    <provider classname="badtrip.evolution.operators.SubtreeSlideTransmission"/>
+    <provider classname="badtrip.evolution.operators.TreeOperatorTransmission"/>
+    <provider classname="badtrip.evolution.operators.UniformTransmission"/>
+    <provider classname="badtrip.evolution.operators.WilsonBaldingNewHeight"/>
+    <provider classname="badtrip.evolution.operators.WilsonBaldingTransmission"/>
+    <provider classname="badtrip.evolution.sitemodel.SiteModelPoMo"/>
+    <provider classname="badtrip.evolution.substitutionmodel.MutationModel"/>
+    <provider classname="badtrip.evolution.substitutionmodel.PoMoGeneral"/>
+    <provider classname="badtrip.evolution.tree.NodePoMo"/>
+    <provider classname="badtrip.evolution.tree.TraitSetPoMo"/>
+    <provider classname="badtrip.evolution.tree.TreePoMo"/>
+  </service>
+</package>
