@@ -1,0 +1,24 @@
+<itsabeastystatewerein version='2.0' sample='129999'>
+<statenode id='tree'>((Hhost_18:3173.343025996055,(Hhost_96:921.3739871270955,((((Hhost_24:1333.8380563472238,((((Hhost_101:170.39387968341543)Hhost_43:2978.1786175616635)Hhost_15:6210.789275510371)Hhost_39:1244.6461930932492)Hhost_55:1567.9871284932742)Hhost_97:717.2390600546132)Hhost_45:1463.0243452998257,Hhost_49:2703.23588829282)Hhost_21:1339.1410714283193)Hhost_53:2394.0930362419786,((Hhost_70:3140.4269910286785,((Hhost_59:4640.362913987965)Hhost_85:2439.3105163268774,Hhost_99:3082.144499344122)Hhost_71:3453.4233908769274,Hhost_54:4092.9126396972897)Hhost_33:2686.5121541402004,Hhost_62:6074.233247458047)Hhost_42:4453.561008965215)Hhost_22:4084.086735274239,Hhost_82:4941.064654893758)Hhost_14:7680.874476218858)Hhost_1:0.0</statenode>
+<statenode id='PoMo.bottleneck'>PoMo.bottleneck[1 1] (-Infinity,10000.0): 23.769663328101906 </statenode>
+<statenode id='mutationRate'>mutationRate[1 1] (0.0,Infinity): 4.5722065379662094E-4 </statenode>
+<statenode id='PoMo.fitness'>PoMo.fitness[4 1] (0.8,1.2): 1.0 1.0 1.0 1.0 </statenode>
+<statenode id='PoMo.mutRates'>PoMo.mutRates[2 1] (0.0,0.3): 0.04755935550466821 0.03521362150602696 </statenode>
+<statenode id='PoMo.seqError'>PoMo.seqError[1 1] (-Infinity,Infinity): 0.0 </statenode>
+<statenode id='PoMo.nucFreqs'>PoMo.nucFreqs[4 1] (0.0,Infinity): 0.2888822091643239 0.26213166520185566 0.23643938109227533 0.2125467445415447 </statenode>
+<statenode id='PoMo.rootFreqs'>PoMo.rootFreqs[4 1] (-Infinity,Infinity): 0.25 0.25 0.25 0.25 </statenode>
+</itsabeastystatewerein>
+<!--
+{"operators":[
+{"id":"mutScaler","p":0.9500000000000001,"accept":2170,"reject":234,"acceptFC":0,"rejectFC":0,"rejectIv":0,"rejectOp":0},
+{"id":"muRateScaler","p":0.9500000000000001,"accept":2087,"reject":300,"acceptFC":0,"rejectFC":0,"rejectIv":0,"rejectOp":0},
+{"id":"bottleneckScaler","p":0.8999999999999999,"accept":2259,"reject":114,"acceptFC":0,"rejectFC":0,"rejectIv":0,"rejectOp":0},
+{"id":"RelativeScaler","p":0.9500000000000001,"accept":2130,"reject":373,"acceptFC":0,"rejectFC":0,"rejectIv":0,"rejectOp":0},
+{"id":"unknown","p":"NaN","accept":20095,"reject":4207,"acceptFC":0,"rejectFC":0,"rejectIv":0,"rejectOp":0},
+{"id":"unknown","p":"NaN","accept":12548,"reject":11448,"acceptFC":0,"rejectFC":0,"rejectIv":0,"rejectOp":0},
+{"id":"unknown","p":"NaN","accept":9148,"reject":14671,"acceptFC":0,"rejectFC":0,"rejectIv":430,"rejectOp":430},
+{"id":"unknown","p":"NaN","accept":3960,"reject":20001,"acceptFC":0,"rejectFC":0,"rejectIv":18927,"rejectOp":18927},
+{"id":"unknown","p":"NaN","accept":13528,"reject":10472,"acceptFC":0,"rejectFC":0,"rejectIv":1303,"rejectOp":1303},
+{"id":"freqExchanger","p":0.010000000000000004,"accept":226,"reject":29,"acceptFC":0,"rejectFC":0,"rejectIv":0,"rejectOp":0}
+]}
+-->
