@@ -5,15 +5,23 @@ library(adegenet)
 
 args <- commandArgs(trailingOnly = TRUE)
 
-if (length(args) != 1) {
+if (length(args) != 2) {
   stop(
-    "Usage: Rscript seedy2.R <output_dir>",
+    "Usage: Rscript seedy2.R <output_dir> <mut_rate>",
     call. = FALSE
   )
 }
 
 mainDir <- args[1]
-subDir <- "test_sim4"
+mut_rate <- as.numeric(args[2])
+
+if (is.na(mut_rate)) {
+  stop("mut_rate must be numeric", call. = FALSE)
+}
+
+k <- as.integer(floor(-log10(mut_rate)))
+
+subDir <- paste0("sim_2_minus", k)
 outDir <- file.path(mainDir, subDir)
 
 hcv_fasta <- entrez_fetch(
@@ -30,7 +38,7 @@ nt_map <- c(A = 1, C = 2, G = 3, T = 4)
 hcv_numeric <- nt_map[strsplit(hcv_seq, "")[[1]]]
 
 samplesize <- 3000
-iterations <- 3
+iterations <- 100
 
 if (!dir.exists(outDir)) {
   dir.create(outDir, recursive = TRUE)
@@ -50,7 +58,7 @@ for (k in seq_len(iterations)) {
     init.sus = 100,
     init.inf = 1,
 
-    inf.rate = 0.0002,
+    inf.rate = 0.0004,
     rem.rate = 0.0002,
 
     mut.rate = 1e-4,
@@ -62,7 +70,7 @@ for (k in seq_len(iterations)) {
     samp.freq = 1,
 
     full = TRUE,
-    mincases = 10,
+    mincases = 50,
     ref.strain = hcv_numeric
   )
 
