@@ -48,7 +48,7 @@ def split_up_reads_with_inputfile(outbreak_dir, phyloscanner_dir):
             if record.id.startswith(f"host{idx}_"):
                 title = record.id
                 freq = float(title.split("freq")[-1])
-                if freq > 0.1:
+                if freq > -0.1:
                     host_records[idx].append(record)
                     break
 

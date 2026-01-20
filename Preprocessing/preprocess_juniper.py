@@ -140,15 +140,17 @@ def call_variants(reference, sequences_with_freqs):
         if not alt_weights:
             continue
 
-        alt = max(alt_weights, key=alt_weights.get)
-        alt_weight = alt_weights[alt]
-
-        variants.append((pos + 1, ref, alt, alt_weight))
+        for alt, weight in alt_weights.items():
+            variants.append((pos + 1, ref, alt, weight))
 
     return variants
 
 
 def write_lofreq_vcf(filename, reference, variants, sample_name, depth=3000):
+
+    by_pos = defaultdict(list)
+    for pos, ref, alt, weight in variants:
+        by_pos[pos].append((alt, weight))
 
     with open(filename, "w") as f:
         # Header
@@ -156,11 +158,33 @@ def write_lofreq_vcf(filename, reference, variants, sample_name, depth=3000):
         f.write(f"##contig=<ID={sample_name},length={len(reference)}>\n")
         f.write("#CHROM\tPOS\tID\tREF\tALT\tQUAL\tFILTER\tINFO\n")
 
-        for pos, ref, alt, alt_weight in variants:
-            af = alt_weight    # allele frequency
-            alt_count = int(af*depth)
-            info = f"AF={af:.6f};DP={depth};AC={alt_count}"
-            f.write(f"{sample_name}\t{pos}\t.\t{ref}\t{alt}\t.\tPASS\t{info}\n")
+        # for pos, ref, alt, alt_weight in variants:
+        #     af = alt_weight    # allele frequency
+        #     alt_count = int(af*depth)
+        #     info = f"AF={af:.6f};DP={depth};AC={alt_count}"
+        #     f.write(f"{sample_name}\t{pos}\t.\t{ref}\t{alt}\t.\tPASS\t{info}\n")
+
+        for pos in sorted(by_pos):
+            ref = reference[pos - 1]
+
+            alts = []
+            afs = []
+            acs = []
+
+            for alt, weight in by_pos[pos]:
+                alts.append(alt)
+                afs.append(f"{weight:.6f}")
+                acs.append(str(int(round(weight * depth))))
+
+            alt_str = ",".join(alts)
+            af_str = ",".join(afs)
+            ac_str = ",".join(acs)
+
+            info = f"DP={depth};AF={af_str};AC={ac_str}"
+
+            f.write(
+                f"{sample_name}\t{pos}\t.\t{ref}\t{alt_str}\t.\tPASS\t{info}\n"
+            )
 
 
 def get_vcf_files(outbreak_path):
