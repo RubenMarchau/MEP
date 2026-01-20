@@ -54,6 +54,8 @@ for (k in seq_len(iterations)) {
     dir.create(outbreakDir)
   }
 
+  set.seed(1000 + k)
+
   W <- simulateoutbreak(
     init.sus = 100,
     init.inf = 1,
@@ -61,7 +63,7 @@ for (k in seq_len(iterations)) {
     inf.rate = 0.0004,
     rem.rate = 0.0002,
 
-    mut.rate = 1e-4,
+    mut.rate = mut_rate,
     inoc.size = 10,
     equi.pop = 3000,
 
