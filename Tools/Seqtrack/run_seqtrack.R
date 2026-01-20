@@ -86,7 +86,7 @@ for (ob_dir in outbreak_dirs) {
 
   dna <- fasta2DNAbin(fasta_file)
 
-  D <- dist.dna(dna, model="TN93")
+  D <- dist.dna(dna, model="raw")
   D_mat <- as.matrix(D)
 
   # --- seqTrack ----
