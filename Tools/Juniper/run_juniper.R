@@ -8,7 +8,7 @@ if (length(args) != 3) {
 
 input_dir <- args[1]
 output_dir <- args[2]
-mut_rate <- args[3]
+mut_rate <- as.numeric(args[3])
 
 if (!dir.exists(input_dir)) {
   stop("Input directory does not exist: ", input_dir)
@@ -55,7 +55,7 @@ for (ob_dir in outbreak_dirs) {
     init_R = 2,
     init_pi = 0.9,
 
-    ongoing = FALSE
+    ongoing = FALSE,
 
     filters = list(
       af = 0.005,
