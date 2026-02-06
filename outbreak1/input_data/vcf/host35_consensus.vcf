@@ -1,0 +1,24 @@
+##fileformat=VCFv4.2
+##contig=<ID=host35_consensus,length=9646>
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+host35_consensus	828	.	C	G	.	PASS	DP=3000;AF=0.000333;AC=1
+host35_consensus	1157	.	A	G	.	PASS	DP=3000;AF=0.157333;AC=472
+host35_consensus	1500	.	G	C	.	PASS	DP=3000;AF=0.000667;AC=2
+host35_consensus	1503	.	C	A	.	PASS	DP=3000;AF=0.000667;AC=2
+host35_consensus	1657	.	A	T	.	PASS	DP=3000;AF=0.005333;AC=16
+host35_consensus	1756	.	T	C	.	PASS	DP=3000;AF=0.374333;AC=1123
+host35_consensus	2497	.	T	C	.	PASS	DP=3000;AF=0.289667;AC=869
+host35_consensus	3062	.	T	A	.	PASS	DP=3000;AF=0.000333;AC=1
+host35_consensus	3361	.	G	A	.	PASS	DP=3000;AF=0.025333;AC=76
+host35_consensus	3775	.	G	C	.	PASS	DP=3000;AF=0.000333;AC=1
+host35_consensus	4201	.	A	C	.	PASS	DP=3000;AF=0.018000;AC=54
+host35_consensus	5772	.	C	T	.	PASS	DP=3000;AF=0.000667;AC=2
+host35_consensus	5994	.	G	T	.	PASS	DP=3000;AF=0.001333;AC=4
+host35_consensus	6127	.	T	A	.	PASS	DP=3000;AF=0.001333;AC=4
+host35_consensus	6131	.	A	C	.	PASS	DP=3000;AF=0.020000;AC=60
+host35_consensus	6770	.	G	T	.	PASS	DP=3000;AF=0.289667;AC=869
+host35_consensus	7062	.	C	G	.	PASS	DP=3000;AF=0.000333;AC=1
+host35_consensus	7369	.	A	C	.	PASS	DP=3000;AF=0.010000;AC=30
+host35_consensus	7535	.	G	T	.	PASS	DP=3000;AF=0.018667;AC=56
+host35_consensus	7549	.	G	A	.	PASS	DP=3000;AF=0.002000;AC=6
+host35_consensus	7697	.	A	G	.	PASS	DP=3000;AF=0.000667;AC=2

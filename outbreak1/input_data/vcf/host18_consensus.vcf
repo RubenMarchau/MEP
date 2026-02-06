@@ -1,0 +1,37 @@
+##fileformat=VCFv4.2
+##contig=<ID=host18_consensus,length=9646>
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+host18_consensus	535	.	G	T	.	PASS	DP=3000;AF=0.295087;AC=885
+host18_consensus	837	.	C	G	.	PASS	DP=3000;AF=0.001346;AC=4
+host18_consensus	1250	.	A	C	.	PASS	DP=3000;AF=0.099596;AC=299
+host18_consensus	1426	.	T	C	.	PASS	DP=3000;AF=0.000336;AC=1
+host18_consensus	1589	.	A	T	.	PASS	DP=3000;AF=0.000336;AC=1
+host18_consensus	1698	.	A	C	.	PASS	DP=3000;AF=0.007402;AC=22
+host18_consensus	2063	.	G	T	.	PASS	DP=3000;AF=0.000673;AC=2
+host18_consensus	2606	.	T	C	.	PASS	DP=3000;AF=0.002019;AC=6
+host18_consensus	2941	.	G	A	.	PASS	DP=3000;AF=0.020188;AC=61
+host18_consensus	2952	.	G	C	.	PASS	DP=3000;AF=0.000673;AC=2
+host18_consensus	3075	.	T	C	.	PASS	DP=3000;AF=0.014132;AC=42
+host18_consensus	3167	.	G	T	.	PASS	DP=3000;AF=0.000673;AC=2
+host18_consensus	3458	.	A	G	.	PASS	DP=3000;AF=0.000673;AC=2
+host18_consensus	3695	.	A	T	.	PASS	DP=3000;AF=0.099596;AC=299
+host18_consensus	3940	.	C	G	.	PASS	DP=3000;AF=0.063930;AC=192
+host18_consensus	4041	.	C	T	.	PASS	DP=3000;AF=0.002692;AC=8
+host18_consensus	4772	.	A	G	.	PASS	DP=3000;AF=0.001346;AC=4
+host18_consensus	4894	.	G	T	.	PASS	DP=3000;AF=0.002019;AC=6
+host18_consensus	5005	.	T	C	.	PASS	DP=3000;AF=0.004711;AC=14
+host18_consensus	5101	.	T	G	.	PASS	DP=3000;AF=0.000673;AC=2
+host18_consensus	5543	.	A	C	.	PASS	DP=3000;AF=0.004711;AC=14
+host18_consensus	5586	.	G	T	.	PASS	DP=3000;AF=0.295087;AC=885
+host18_consensus	5601	.	C	T	.	PASS	DP=3000;AF=0.394684;AC=1184
+host18_consensus	6004	.	A	C	.	PASS	DP=3000;AF=0.000336;AC=1
+host18_consensus	6642	.	T	A	.	PASS	DP=3000;AF=0.001346;AC=4
+host18_consensus	6812	.	G	C	.	PASS	DP=3000;AF=0.005384;AC=16
+host18_consensus	7126	.	C	G	.	PASS	DP=3000;AF=0.004038;AC=12
+host18_consensus	7405	.	A	C	.	PASS	DP=3000;AF=0.001346;AC=4
+host18_consensus	7407	.	T	A	.	PASS	DP=3000;AF=0.295087;AC=885
+host18_consensus	7478	.	A	G	.	PASS	DP=3000;AF=0.002019;AC=6
+host18_consensus	8697	.	T	G	.	PASS	DP=3000;AF=0.002692;AC=8
+host18_consensus	8928	.	A	C	.	PASS	DP=3000;AF=0.000336;AC=1
+host18_consensus	9153	.	G	A	.	PASS	DP=3000;AF=0.020188;AC=61
+host18_consensus	9237	.	G	C	.	PASS	DP=3000;AF=0.099596;AC=299
