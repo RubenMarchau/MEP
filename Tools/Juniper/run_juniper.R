@@ -42,10 +42,12 @@ for (ob_dir in outbreak_dirs) {
   setwd(file.path(ob_dir))
 
   init <- juniper0::initialize(
-    n_global = 500,
-    n_local = 200,
+    n_global = 1000,
+    n_local = 100,
     sample_every = 100,
+
     init_mu = mut_rate,
+    upper_mu = 1e-2,
 
     a_g = 3,
     lambda_g = 0.3,
@@ -58,9 +60,9 @@ for (ob_dir in outbreak_dirs) {
     ongoing = FALSE,
 
     filters = list(
-      af = 0.005,
-      dp = 50,
-      sb = 0
+      af = 0,
+      dp = 2,
+      sb = 1
     )
   )
 

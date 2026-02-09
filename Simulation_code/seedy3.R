@@ -1,37 +1,48 @@
 library(seedy)
-library(rentrez)
 library(Biostrings)
 library(adegenet)
 
 args <- commandArgs(trailingOnly = TRUE)
 
-if (length(args) != 2) {
+if (length(args) != 4) {
   stop(
-    "Usage: Rscript seedy2.R <output_dir> <mut_rate>",
+    "Usage: Rscript seedy3.R <output_dir> <ref_fasta> <mut_rate> <job_id>",
     call. = FALSE
   )
 }
 
 mainDir <- args[1]
-mut_rate <- as.numeric(args[2])
+ref_path <- args[2]
+mut_rate <- as.numeric(args[3])
+job_id   <- as.integer(args[4])
+
+if (is.na(mut_rate)) stop("mut_rate must be numeric", call. = FALSE)
+if (is.na(job_id))   stop("job_id must be integer", call. = FALSE)
 
 if (is.na(mut_rate)) {
   stop("mut_rate must be numeric", call. = FALSE)
 }
+
+block_size <- 10
+
+start_idx <- (job_id - 1) * block_size + 1
+end_idx   <- start_idx + block_size - 1
 
 k <- as.integer(floor(-log10(mut_rate)))
 
 subDir <- paste0("sim_2_minus", k)
 outDir <- file.path(mainDir, subDir)
 
-hcv_fasta <- entrez_fetch(
-  db = "nuccore",
-  id = "NC_004102.1",
-  rettype = "fasta",
-  retmode = "text"
-)
+fasta_lines <- readLines(ref_path)
 
-hcv_seq <- paste0(strsplit(hcv_fasta, "\n")[[1]][-1], collapse = "")
+# Keep full FASTA text (for writing later)
+hcv_fasta <- paste(fasta_lines, collapse = "\n")
+
+# Remove header lines (anything starting with '>')
+seq_lines <- fasta_lines[!grepl("^>", fasta_lines)]
+
+# Concatenate sequence into one string
+hcv_seq <- paste0(seq_lines, collapse = "")
 
 nt_map <- c(A = 1, C = 2, G = 3, T = 4)
 
@@ -41,7 +52,7 @@ samplesize <- 3000
 target_amount <- 100
 max_attempts <- 400
 
-success <- 0
+current_idx <- start_idx - 1
 attempt <- 0
 
 if (!dir.exists(outDir)) {
@@ -50,10 +61,10 @@ if (!dir.exists(outDir)) {
 
 setwd(outDir)
 
-while (success < target_amount && attempt < max_attempts) {
+while (current_idx < end_idx && attempt < max_attempts) {
 
   attempt <- attempt + 1
-  set.seed(1000 + attempt)
+  set.seed(1000 * job_id + attempt)
 
   W <- tryCatch(
     simulateoutbreak(
@@ -84,9 +95,10 @@ while (success < target_amount && attempt < max_attempts) {
   if (is.null(W)) next
 
   # --- success ----
-  success <- success + 1
+  current_idx <- current_idx + 1
+  outbreak_id <- current_idx
 
-  outbreakDir <- file.path(outDir, paste0("outbreak", success))
+  outbreakDir <- file.path(outDir, paste0("outbreak", outbreak_id))
   if (!dir.exists(outbreakDir)) {
     dir.create(outbreakDir)
   }
@@ -96,12 +108,12 @@ while (success < target_amount && attempt < max_attempts) {
 
   sampledata <- W$sampledata
   write.csv(sampledata,
-    file.path(outbreakDir, sprintf("sample_data_%s.csv", success)),
+    file.path(outbreakDir, sprintf("sample_data_%s.csv", outbreak_id)),
     row.names = FALSE
   )
 
   epidata <- W$epidata
-  write.csv(epidata, file.path(outbreakDir, sprintf("epidata_%s.csv", success)), row.names = FALSE)
+  write.csv(epidata, file.path(outbreakDir, sprintf("epidata_%s.csv", outbreak_id)), row.names = FALSE)
 
   dna_data <- W$libr
   length(dna_data)
@@ -112,7 +124,7 @@ while (success < target_amount && attempt < max_attempts) {
 
   end_time <- W$endtime
 
-  fasta_file <- file.path(outbreakDir, sprintf("outbreak_%d.fasta", success))
+  fasta_file <- file.path(outbreakDir, sprintf("outbreak_%d.fasta", outbreak_id))
   con <- file(fasta_file, "w")
 
   for (h in seq_along(W$obs.strain)) {
