@@ -1,0 +1,25 @@
+<itsabeastystatewerein version='2.0' sample='10000'>
+<statenode id='tree'>((Hhost_43:1537.4228375152452)Hhost_30:1843.979522752932,(((Hhost_34:5333.957855889508,((((Hhost_48:2227.888074194212,(((Hhost_28:251.32770235680073,Hhost_38:1166.4257612584188)Hhost_53:733.9793410040838,(Hhost_49:503.6584230651497)Hhost_89:1054.6661945333726)Hhost_84:7461.676592346914)Hhost_78:2870.3276579225203,(Hhost_22:565.3448299379525,Hhost_50:607.2613876045289,((Hhost_61:753.1952392311287)Hhost_77:1246.0758945139023)Hhost_45:1031.3724724939457)Hhost_40:2923.5276658771472)Hhost_14:1382.5832519414034,(((Hhost_90:2361.263733622349)Hhost_80:1063.974651792756,Hhost_41:2589.6861002314326,((Hhost_101:2599.774835070544)Hhost_88:866.9338860881326,(((Hhost_27:621.3108403955084)Hhost_3:34.786230724072084)Hhost_83:3816.676436169808)Hhost_26:1466.463574951922,Hhost_56:1925.900696868317)Hhost_59:3766.43076205175,Hhost_54:4262.3200640485375)Hhost_16:683.9909477350375)Hhost_51:3139.8536086924723)Hhost_44:836.0880889249602,(Hhost_15:3320.82776105206,Hhost_73:6887.492857838071,Hhost_85:7911.816631657042,Hhost_74:10474.372656024549,(Hhost_9:5049.591089960901,Hhost_95:5190.978669931068,(Hhost_57:82.98473840796942,(Hhost_39:831.7649938723262,Hhost_76:2502.383007671124)Hhost_21:834.7782630236215)Hhost_6:11437.498083574992)Hhost_64:10689.786511770108,(Hhost_67:79.49114394690696)Hhost_66:12901.651821373376)Hhost_98:1456.9837174468048,(Hhost_24:841.0754770905041,Hhost_23:1333.5983081088052)Hhost_2:2567.878870311026)Hhost_19:179.47305342147592,Hhost_86:2191.630309698048)Hhost_18:5646.480771327893)Hhost_58:1211.8341779936454,(((Hhost_25:1854.9739747888525)Hhost_33:522.3939971026484,((Hhost_5:2946.593731319659,Hhost_91:3560.2442180761354)Hhost_4:736.7539256498967)Hhost_96:12463.925538700722)Hhost_17:5926.782141636402,Hhost_70:9831.735540885667,(Hhost_71:639.6674213283113)Hhost_99:13933.301650414462)Hhost_12:4054.8161133483154,Hhost_11:4316.299679087206,(Hhost_32:1285.3961372767953,((Hhost_46:294.6540769604617,Hhost_13:1810.418867754328)Hhost_8:914.8364779978074)Hhost_81:1596.8410310075196,Hhost_72:2807.7417815505687)Hhost_75:10016.720516982517)Hhost_65:1158.6149528126189,Hhost_42:2210.7394590673503,Hhost_92:2551.4659364001855)Hhost_36:3426.979924687548,(Hhost_7:2086.5961764236636,(Hhost_93:1796.27738733156,Hhost_62:1984.1859239110781,Hhost_100:4107.8658191609065)Hhost_87:3664.604993434157)Hhost_94:3799.93689007598)Hhost_1:0.0</statenode>
+<statenode id='PoMo.bottleneck'>PoMo.bottleneck[1 1] (-Infinity,10000.0): 0.20216428373089187 </statenode>
+<statenode id='mutationRate'>mutationRate[1 1] (0.0,Infinity): 9.170487688322929E-4 </statenode>
+<statenode id='PoMo.fitness'>PoMo.fitness[4 1] (0.8,1.2): 1.0 1.0 1.0 1.0 </statenode>
+<statenode id='PoMo.mutRates'>PoMo.mutRates[2 1] (0.0,0.3): 0.02097565908316242 0.023853628592849074 </statenode>
+<statenode id='PoMo.seqError'>PoMo.seqError[1 1] (-Infinity,Infinity): 1.9294483295912895E-5 </statenode>
+<statenode id='PoMo.nucFreqs'>PoMo.nucFreqs[4 1] (0.0,Infinity): 0.27348631182002786 0.25774283149678784 0.21661566796567527 0.252155188717509 </statenode>
+<statenode id='PoMo.rootFreqs'>PoMo.rootFreqs[4 1] (-Infinity,Infinity): 0.25 0.25 0.25 0.25 </statenode>
+</itsabeastystatewerein>
+<!--
+{"operators":[
+{"id":"mutScaler","p":0.9500000000000001,"accept":130,"reject":47,"acceptFC":0,"rejectFC":0,"rejectIv":0,"rejectOp":0},
+{"id":"muRateScaler","p":0.9500000000000001,"accept":113,"reject":74,"acceptFC":0,"rejectFC":0,"rejectIv":0,"rejectOp":0},
+{"id":"bottleneckScaler","p":0.8999999999999999,"accept":162,"reject":6,"acceptFC":0,"rejectFC":0,"rejectIv":0,"rejectOp":0},
+{"id":"RelativeScaler","p":0.9500000000000001,"accept":154,"reject":47,"acceptFC":0,"rejectFC":0,"rejectIv":0,"rejectOp":0},
+{"id":"unknown","p":"NaN","accept":1591,"reject":294,"acceptFC":0,"rejectFC":0,"rejectIv":0,"rejectOp":0},
+{"id":"unknown","p":"NaN","accept":1148,"reject":648,"acceptFC":0,"rejectFC":0,"rejectIv":0,"rejectOp":0},
+{"id":"unknown","p":"NaN","accept":926,"reject":839,"acceptFC":0,"rejectFC":0,"rejectIv":0,"rejectOp":0},
+{"id":"unknown","p":"NaN","accept":544,"reject":1256,"acceptFC":0,"rejectFC":0,"rejectIv":1244,"rejectOp":1244},
+{"id":"unknown","p":"NaN","accept":1126,"reject":715,"acceptFC":0,"rejectFC":0,"rejectIv":131,"rejectOp":131},
+{"id":"freqExchanger","p":0.010000000000000004,"accept":20,"reject":0,"acceptFC":0,"rejectFC":0,"rejectIv":0,"rejectOp":0},
+{"id":"errRateScaler","p":0.9500000000000001,"accept":76,"reject":85,"acceptFC":0,"rejectFC":0,"rejectIv":0,"rejectOp":0}
+]}
+-->
