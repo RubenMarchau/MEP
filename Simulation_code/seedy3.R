@@ -19,7 +19,7 @@ job_id   <- as.integer(args[4])
 if (is.na(mut_rate)) stop("mut_rate must be numeric", call. = FALSE)
 if (is.na(job_id))   stop("job_id must be integer", call. = FALSE)
 
-block_size <- 50
+block_size <- 10
 
 start_idx <- (job_id - 1) * block_size + 1
 end_idx   <- start_idx + block_size - 1
