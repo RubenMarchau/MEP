@@ -1,8 +1,0 @@
-##fileformat=VCFv4.2
-##contig=<ID=host63_consensus,length=9646>
-#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
-host63_consensus	1010	.	T	C	.	PASS	DP=3000;AF=0.041695;AC=125
-host63_consensus	3824	.	G	A	.	PASS	DP=3000;AF=0.023240;AC=70
-host63_consensus	5571	.	G	C	.	PASS	DP=3000;AF=0.002051;AC=6
-host63_consensus	6549	.	T	G	.	PASS	DP=3000;AF=0.023240;AC=70
-host63_consensus	8298	.	C	G	.	PASS	DP=3000;AF=0.023240;AC=70
