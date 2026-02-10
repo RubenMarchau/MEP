@@ -28,9 +28,10 @@ block_size <- 10
 start_idx <- (job_id - 1) * block_size + 1
 end_idx   <- start_idx + block_size - 1
 
-k <- as.integer(floor(-log10(mut_rate)))
-
-subDir <- paste0("sim_2_minus", k)
+subDir <- paste0(
+  "sim_2_",
+  gsub("e-", "e_", format(mut_rate, scientific = TRUE))
+)
 outDir <- file.path(mainDir, subDir)
 
 fasta_lines <- readLines(ref_path)
@@ -44,7 +45,7 @@ seq_lines <- fasta_lines[!grepl("^>", fasta_lines)]
 # Concatenate sequence into one string
 hcv_seq <- paste0(seq_lines, collapse = "")
 
-nt_map <- c(A = 1, C = 2, G = 3, T = 4)
+nt_map <- c(C = 1, A = 2, G = 3, T = 4)
 
 hcv_numeric <- nt_map[strsplit(hcv_seq, "")[[1]]]
 
@@ -87,7 +88,7 @@ while (current_idx < end_idx && attempt < max_attempts) {
       ref.strain = hcv_numeric
     ),
     error = function(e) {
-      message("Outbreak ", success, " failed:", e$message)
+      message("Outbreak ", outbreak_id, " failed:", e$message)
       return(NULL)
     }
   )
