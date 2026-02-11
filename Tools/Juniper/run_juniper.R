@@ -2,13 +2,14 @@ library(juniper0)
 
 args <- commandArgs(trailingOnly = TRUE)
 
-if (length(args) != 3) {
-  stop("Wrong inputs, two paths are required and mut_rate are required")
+if (length(args) != 4) {
+  stop("Wrong inputs, two paths are required, mut_rate and job_id are required")
 }
 
 input_dir <- args[1]
 output_dir <- args[2]
 mut_rate <- as.numeric(args[3])
+job_id <- args[4]
 
 if (!dir.exists(input_dir)) {
   stop("Input directory does not exist: ", input_dir)
@@ -35,7 +36,17 @@ outbreak_dirs <- list.dirs(
   recursive = FALSE,
   full.names = TRUE)
 
-for (ob_dir in outbreak_dirs) {
+block_size <- 10
+n_total <- length(outbreak_dirs)
+
+start_idx <- (job_id - 1) * block_size + 1
+end_idx   <- min(job_id * block_size, n_total)
+
+current_outbreaks <- outbreak_dirs[start_idx:end_idx]
+
+cat("Job", job_id, "processing outbreaks", start_idx, "to", end_idx, "\n")
+
+for (ob_dir in current_outbreaks) {
   outbreak_name <- basename(ob_dir)
   message("Processing: ", basename(ob_dir))
 
