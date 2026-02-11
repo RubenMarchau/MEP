@@ -3,7 +3,7 @@ library(juniper0)
 args <- commandArgs(trailingOnly = TRUE)
 
 if (length(args) != 3) {
-  stop("Wrong inputs, two are paths are required and mut_rate are required")
+  stop("Wrong inputs, two paths are required and mut_rate are required")
 }
 
 input_dir <- args[1]
@@ -42,29 +42,28 @@ for (ob_dir in outbreak_dirs) {
   setwd(file.path(ob_dir))
 
   init <- juniper0::initialize(
-    n_global = 1000,
-    n_local = 100,
+    n_global = 500,
+    n_local = 200,
     sample_every = 100,
 
-    init_mu = mut_rate,
-    upper_mu = 1e-2,
+#    init_mu = mut_rate,
 
-    a_g = 3,
-    lambda_g = 0.3,
-    a_s = 3,
-    lambda_s = 0.3,
+#    a_g = 3,
+#    lambda_g = 0.3,
+#    a_s = 3,
+#    lambda_s = 0.3,
 
-    init_R = 2,
-    init_pi = 0.9,
+#    init_R = 2,
+#    init_pi = 0.9,
 
-    ongoing = FALSE,
+#    ongoing = FALSE,
 
-    filters = list(
-      af = 0,
-      dp = 2,
-      sb = 1
-    )
-  )
+#    filters = list(
+#      af = 0,
+#      dp = 50,
+#      sb = 0
+#    )
+   )
 
   res <- juniper0::run_mcmc(init)
 
