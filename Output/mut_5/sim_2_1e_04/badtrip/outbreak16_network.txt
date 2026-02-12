@@ -1,0 +1,746 @@
+Hosts: Hhost_1, Hhost_10, Hhost_33, Hhost_40, Hhost_61, Hhost_4, Hhost_90, Hhost_18, Hhost_77, Hhost_38, Hhost_12, Hhost_27, Hhost_97, Hhost_16, Hhost_88, Hhost_3, Hhost_92, Hhost_8, Hhost_94, Hhost_98, Hhost_29, Hhost_66, Hhost_57, Hhost_86, Hhost_83, Hhost_42, Hhost_87, Hhost_24, Hhost_6, Hhost_15, Hhost_37, Hhost_9, Hhost_36, Hhost_41, Hhost_53, Hhost_50, Hhost_59, Hhost_17, Hhost_7, Hhost_67, Hhost_28, Hhost_68, Hhost_76, Hhost_80, Hhost_47, Hhost_60, Hhost_49, Hhost_85, Hhost_100, Hhost_2, Hhost_39, Hhost_72, Hhost_31, Hhost_58, Hhost_20, Hhost_62, Hhost_69, Hhost_74, Hhost_89, Hhost_52, Hhost_55, Hhost_5, Hhost_23, Hhost_101, Hhost_25, Hhost_82, Hhost_73, Hhost_70, Hhost_13, Hhost_32, Hhost_30, Hhost_65, Hhost_63, Hhost_46, Hhost_75, Hhost_95, Hhost_96, Hhost_64, Hhost_93, Hhost_56, Hhost_91, 
+
+
+Probabilities of being root: Hhost_1 1.0, Hhost_10 0.0, Hhost_33 0.0, Hhost_40 0.0, Hhost_61 0.0, Hhost_4 0.0, Hhost_90 0.0, Hhost_18 0.0, Hhost_77 0.0, Hhost_38 0.0, Hhost_12 0.0, Hhost_27 0.0, Hhost_97 0.0, Hhost_16 0.0, Hhost_88 0.0, Hhost_3 0.0, Hhost_92 0.0, Hhost_8 0.0, Hhost_94 0.0, Hhost_98 0.0, Hhost_29 0.0, Hhost_66 0.0, Hhost_57 0.0, Hhost_86 0.0, Hhost_83 0.0, Hhost_42 0.0, Hhost_87 0.0, Hhost_24 0.0, Hhost_6 0.0, Hhost_15 0.0, Hhost_37 0.0, Hhost_9 0.0, Hhost_36 0.0, Hhost_41 0.0, Hhost_53 0.0, Hhost_50 0.0, Hhost_59 0.0, Hhost_17 0.0, Hhost_7 0.0, Hhost_67 0.0, Hhost_28 0.0, Hhost_68 0.0, Hhost_76 0.0, Hhost_80 0.0, Hhost_47 0.0, Hhost_60 0.0, Hhost_49 0.0, Hhost_85 0.0, Hhost_100 0.0, Hhost_2 0.0, Hhost_39 0.0, Hhost_72 0.0, Hhost_31 0.0, Hhost_58 0.0, Hhost_20 0.0, Hhost_62 0.0, Hhost_69 0.0, Hhost_74 0.0, Hhost_89 0.0, Hhost_52 0.0, Hhost_55 0.0, Hhost_5 0.0, Hhost_23 0.0, Hhost_101 0.0, Hhost_25 0.0, Hhost_82 0.0, Hhost_73 0.0, Hhost_70 0.0, Hhost_13 0.0, Hhost_32 0.0, Hhost_30 0.0, Hhost_65 0.0, Hhost_63 0.0, Hhost_46 0.0, Hhost_75 0.0, Hhost_95 0.0, Hhost_96 0.0, Hhost_64 0.0, Hhost_93 0.0, Hhost_56 0.0, Hhost_91 0.0, 
+
+
+Probabilities direct transmission: 
+
+From host Hhost_1 to : 
+Hhost_10 1.0, Hhost_33 1.0, Hhost_40 0.8641975308641975, Hhost_61 0.654320987654321, 
+
+From host Hhost_10 to : 
+
+
+From host Hhost_33 to : 
+Hhost_40 0.04938271604938271, 
+
+From host Hhost_40 to : 
+Hhost_61 0.345679012345679, Hhost_4 0.7530864197530864, Hhost_90 0.5061728395061729, Hhost_18 0.024691358024691357, 
+
+From host Hhost_61 to : 
+Hhost_40 0.08641975308641975, Hhost_4 0.13580246913580246, Hhost_90 0.037037037037037035, 
+
+From host Hhost_4 to : 
+Hhost_90 0.43209876543209874, Hhost_18 0.1728395061728395, 
+
+From host Hhost_90 to : 
+Hhost_4 0.1111111111111111, Hhost_18 0.8024691358024691, Hhost_77 0.024691358024691357, 
+
+From host Hhost_18 to : 
+Hhost_90 0.024691358024691357, Hhost_77 0.9753086419753086, Hhost_38 1.0, Hhost_12 1.0, Hhost_27 0.9382716049382716, Hhost_88 0.7407407407407407, 
+
+From host Hhost_77 to : 
+
+
+From host Hhost_38 to : 
+
+
+From host Hhost_12 to : 
+Hhost_27 0.06172839506172839, 
+
+From host Hhost_27 to : 
+Hhost_97 0.7407407407407407, Hhost_16 0.6419753086419753, 
+
+From host Hhost_97 to : 
+Hhost_16 0.35802469135802467, Hhost_92 0.38271604938271603, Hhost_86 0.345679012345679, 
+
+From host Hhost_16 to : 
+Hhost_97 0.25925925925925924, Hhost_88 0.25925925925925924, Hhost_3 0.1728395061728395, 
+
+From host Hhost_88 to : 
+Hhost_3 0.8024691358024691, Hhost_98 0.14814814814814814, Hhost_29 0.012345679012345678, 
+
+From host Hhost_3 to : 
+Hhost_92 0.6172839506172839, Hhost_8 0.9382716049382716, Hhost_94 0.5308641975308642, Hhost_98 0.8024691358024691, Hhost_29 0.024691358024691357, Hhost_66 0.38271604938271603, Hhost_57 0.7407407407407407, Hhost_86 0.6419753086419753, Hhost_83 0.5679012345679012, Hhost_87 0.25925925925925924, Hhost_15 0.9629629629629629, Hhost_59 0.07407407407407407, Hhost_17 0.4691358024691358, Hhost_7 0.9135802469135802, Hhost_67 0.691358024691358, Hhost_28 0.1111111111111111, Hhost_68 0.5432098765432098, Hhost_76 0.6666666666666666, Hhost_80 0.41975308641975306, Hhost_47 0.012345679012345678, Hhost_60 0.5925925925925926, Hhost_49 0.037037037037037035, Hhost_85 1.0, Hhost_100 0.6666666666666666, Hhost_2 0.012345679012345678, Hhost_72 0.691358024691358, Hhost_58 0.2345679012345679, 
+
+From host Hhost_92 to : 
+Hhost_8 0.012345679012345678, Hhost_86 0.012345679012345678, 
+
+From host Hhost_8 to : 
+Hhost_94 0.4691358024691358, Hhost_98 0.012345679012345678, Hhost_66 0.4567901234567901, 
+
+From host Hhost_94 to : 
+Hhost_8 0.037037037037037035, Hhost_66 0.16049382716049382, Hhost_57 0.25925925925925924, 
+
+From host Hhost_98 to : 
+Hhost_3 0.024691358024691357, Hhost_8 0.012345679012345678, Hhost_29 0.9629629629629629, 
+
+From host Hhost_29 to : 
+Hhost_98 0.037037037037037035, 
+
+From host Hhost_66 to : 
+Hhost_83 0.24691358024691357, Hhost_42 0.037037037037037035, 
+
+From host Hhost_57 to : 
+Hhost_83 0.14814814814814814, 
+
+From host Hhost_86 to : 
+Hhost_87 0.1728395061728395, Hhost_24 0.5802469135802469, Hhost_6 0.3333333333333333, Hhost_59 0.012345679012345678, 
+
+From host Hhost_83 to : 
+Hhost_42 0.9629629629629629, Hhost_87 0.04938271604938271, 
+
+From host Hhost_42 to : 
+Hhost_83 0.037037037037037035, 
+
+From host Hhost_87 to : 
+Hhost_24 0.3950617283950617, Hhost_6 0.037037037037037035, 
+
+From host Hhost_24 to : 
+Hhost_87 0.2962962962962963, Hhost_6 0.6296296296296297, 
+
+From host Hhost_6 to : 
+Hhost_87 0.2222222222222222, Hhost_24 0.024691358024691357, Hhost_50 0.06172839506172839, Hhost_59 0.25925925925925924, 
+
+From host Hhost_15 to : 
+Hhost_37 0.3333333333333333, Hhost_9 0.41975308641975306, Hhost_41 0.024691358024691357, Hhost_50 0.5679012345679012, Hhost_59 0.06172839506172839, Hhost_17 0.1728395061728395, Hhost_67 0.30864197530864196, Hhost_76 0.06172839506172839, 
+
+From host Hhost_37 to : 
+Hhost_9 0.2345679012345679, Hhost_36 0.37037037037037035, Hhost_41 0.3333333333333333, 
+
+From host Hhost_9 to : 
+Hhost_37 0.24691358024691357, Hhost_41 0.20987654320987653, Hhost_53 0.024691358024691357, 
+
+From host Hhost_36 to : 
+Hhost_41 0.30864197530864196, 
+
+From host Hhost_41 to : 
+Hhost_37 0.35802469135802467, Hhost_9 0.12345679012345678, Hhost_36 0.6296296296296297, Hhost_53 0.6296296296296297, Hhost_2 0.12345679012345678, Hhost_52 0.4444444444444444, 
+
+From host Hhost_53 to : 
+Hhost_2 0.5679012345679012, Hhost_39 0.5308641975308642, Hhost_52 0.012345679012345678, 
+
+From host Hhost_50 to : 
+Hhost_37 0.06172839506172839, Hhost_9 0.2222222222222222, Hhost_41 0.12345679012345678, Hhost_59 0.5925925925925926, Hhost_17 0.35802469135802467, 
+
+From host Hhost_59 to : 
+Hhost_15 0.037037037037037035, Hhost_53 0.012345679012345678, Hhost_50 0.37037037037037035, 
+
+From host Hhost_17 to : 
+Hhost_7 0.08641975308641975, Hhost_76 0.2716049382716049, 
+
+From host Hhost_7 to : 
+Hhost_28 0.8888888888888888, 
+
+From host Hhost_67 to : 
+Hhost_49 0.7283950617283951, 
+
+From host Hhost_28 to : 
+
+
+From host Hhost_68 to : 
+Hhost_80 0.04938271604938271, Hhost_47 0.08641975308641975, Hhost_60 0.1111111111111111, Hhost_49 0.13580246913580246, Hhost_72 0.18518518518518517, 
+
+From host Hhost_76 to : 
+Hhost_80 0.32098765432098764, 
+
+From host Hhost_80 to : 
+Hhost_68 0.4444444444444444, Hhost_47 0.7160493827160493, Hhost_72 0.037037037037037035, 
+
+From host Hhost_47 to : 
+Hhost_53 0.19753086419753085, Hhost_60 0.2962962962962963, Hhost_2 0.2222222222222222, 
+
+From host Hhost_60 to : 
+Hhost_68 0.012345679012345678, Hhost_80 0.20987654320987653, Hhost_47 0.18518518518518517, Hhost_49 0.09876543209876543, Hhost_2 0.07407407407407407, 
+
+From host Hhost_49 to : 
+
+
+From host Hhost_85 to : 
+
+
+From host Hhost_100 to : 
+Hhost_72 0.07407407407407407, Hhost_58 0.024691358024691357, 
+
+From host Hhost_2 to : 
+Hhost_53 0.13580246913580246, Hhost_39 0.4691358024691358, 
+
+From host Hhost_39 to : 
+
+
+From host Hhost_72 to : 
+Hhost_100 0.09876543209876543, Hhost_31 0.7283950617283951, Hhost_58 0.14814814814814814, Hhost_20 0.037037037037037035, Hhost_74 0.06172839506172839, Hhost_52 0.024691358024691357, 
+
+From host Hhost_31 to : 
+Hhost_72 0.012345679012345678, Hhost_58 0.4074074074074074, Hhost_62 0.024691358024691357, Hhost_74 0.4444444444444444, Hhost_89 0.1728395061728395, Hhost_52 0.18518518518518517, 
+
+From host Hhost_58 to : 
+Hhost_100 0.2345679012345679, Hhost_31 0.2716049382716049, Hhost_62 0.654320987654321, Hhost_69 0.06172839506172839, Hhost_74 0.09876543209876543, Hhost_52 0.14814814814814814, 
+
+From host Hhost_20 to : 
+Hhost_62 0.1111111111111111, Hhost_69 0.3333333333333333, Hhost_74 0.012345679012345678, Hhost_52 0.037037037037037035, Hhost_5 0.9012345679012346, Hhost_23 0.9259259259259259, Hhost_101 0.8888888888888888, Hhost_25 0.30864197530864196, Hhost_82 0.37037037037037035, Hhost_73 0.2345679012345679, Hhost_70 0.012345679012345678, Hhost_32 0.49382716049382713, Hhost_30 0.08641975308641975, Hhost_65 0.43209876543209874, Hhost_56 0.08641975308641975, 
+
+From host Hhost_62 to : 
+Hhost_20 0.3950617283950617, Hhost_69 0.6049382716049383, Hhost_52 0.037037037037037035, Hhost_5 0.09876543209876543, Hhost_101 0.037037037037037035, 
+
+From host Hhost_69 to : 
+Hhost_20 0.3950617283950617, Hhost_62 0.037037037037037035, 
+
+From host Hhost_74 to : 
+Hhost_20 0.012345679012345678, Hhost_62 0.037037037037037035, Hhost_89 0.6172839506172839, Hhost_52 0.09876543209876543, Hhost_55 0.1111111111111111, 
+
+From host Hhost_89 to : 
+Hhost_74 0.024691358024691357, Hhost_52 0.012345679012345678, Hhost_55 0.8518518518518519, Hhost_73 0.5432098765432098, Hhost_70 0.18518518518518517, 
+
+From host Hhost_52 to : 
+Hhost_58 0.18518518518518517, Hhost_20 0.06172839506172839, Hhost_62 0.13580246913580246, Hhost_74 0.3333333333333333, Hhost_89 0.06172839506172839, Hhost_55 0.037037037037037035, 
+
+From host Hhost_55 to : 
+Hhost_74 0.024691358024691357, Hhost_89 0.14814814814814814, 
+
+From host Hhost_5 to : 
+Hhost_20 0.024691358024691357, Hhost_23 0.07407407407407407, Hhost_101 0.07407407407407407, 
+
+From host Hhost_23 to : 
+Hhost_20 0.04938271604938271, 
+
+From host Hhost_101 to : 
+Hhost_20 0.024691358024691357, Hhost_25 0.41975308641975306, 
+
+From host Hhost_25 to : 
+Hhost_82 0.6296296296296297, 
+
+From host Hhost_82 to : 
+Hhost_25 0.2716049382716049, Hhost_73 0.024691358024691357, Hhost_32 0.30864197530864196, Hhost_30 0.024691358024691357, Hhost_65 0.19753086419753085, 
+
+From host Hhost_73 to : 
+Hhost_70 0.8024691358024691, Hhost_13 0.13580246913580246, 
+
+From host Hhost_70 to : 
+Hhost_73 0.19753086419753085, Hhost_13 0.8641975308641975, Hhost_75 0.6049382716049383, 
+
+From host Hhost_13 to : 
+
+
+From host Hhost_32 to : 
+Hhost_65 0.37037037037037035, 
+
+From host Hhost_30 to : 
+
+
+From host Hhost_65 to : 
+Hhost_32 0.19753086419753085, Hhost_30 0.8888888888888888, Hhost_63 1.0, Hhost_46 1.0, Hhost_75 0.2222222222222222, Hhost_56 0.8765432098765432, Hhost_91 0.037037037037037035, 
+
+From host Hhost_63 to : 
+
+
+From host Hhost_46 to : 
+Hhost_75 0.1728395061728395, Hhost_95 1.0, Hhost_96 1.0, Hhost_64 0.1728395061728395, Hhost_93 0.8271604938271605, 
+
+From host Hhost_75 to : 
+
+
+From host Hhost_95 to : 
+
+
+From host Hhost_96 to : 
+
+
+From host Hhost_64 to : 
+Hhost_93 0.1728395061728395, 
+
+From host Hhost_93 to : 
+Hhost_64 0.8271604938271605, 
+
+From host Hhost_56 to : 
+Hhost_91 0.9629629629629629, 
+
+From host Hhost_91 to : 
+Hhost_56 0.037037037037037035, 
+
+
+
+Probabilities indirect transmission: 
+From host Hhost_1 to : 
+
+
+From host Hhost_10 to : 
+
+
+From host Hhost_33 to : 
+
+
+From host Hhost_40 to : 
+
+
+From host Hhost_61 to : 
+
+
+From host Hhost_4 to : 
+
+
+From host Hhost_90 to : 
+
+
+From host Hhost_18 to : 
+
+
+From host Hhost_77 to : 
+
+
+From host Hhost_38 to : 
+
+
+From host Hhost_12 to : 
+
+
+From host Hhost_27 to : 
+
+
+From host Hhost_97 to : 
+
+
+From host Hhost_16 to : 
+
+
+From host Hhost_88 to : 
+
+
+From host Hhost_3 to : 
+
+
+From host Hhost_92 to : 
+
+
+From host Hhost_8 to : 
+
+
+From host Hhost_94 to : 
+
+
+From host Hhost_98 to : 
+
+
+From host Hhost_29 to : 
+
+
+From host Hhost_66 to : 
+
+
+From host Hhost_57 to : 
+
+
+From host Hhost_86 to : 
+
+
+From host Hhost_83 to : 
+
+
+From host Hhost_42 to : 
+
+
+From host Hhost_87 to : 
+
+
+From host Hhost_24 to : 
+
+
+From host Hhost_6 to : 
+
+
+From host Hhost_15 to : 
+
+
+From host Hhost_37 to : 
+
+
+From host Hhost_9 to : 
+
+
+From host Hhost_36 to : 
+
+
+From host Hhost_41 to : 
+
+
+From host Hhost_53 to : 
+
+
+From host Hhost_50 to : 
+
+
+From host Hhost_59 to : 
+
+
+From host Hhost_17 to : 
+
+
+From host Hhost_7 to : 
+
+
+From host Hhost_67 to : 
+
+
+From host Hhost_28 to : 
+
+
+From host Hhost_68 to : 
+
+
+From host Hhost_76 to : 
+
+
+From host Hhost_80 to : 
+
+
+From host Hhost_47 to : 
+
+
+From host Hhost_60 to : 
+
+
+From host Hhost_49 to : 
+
+
+From host Hhost_85 to : 
+
+
+From host Hhost_100 to : 
+
+
+From host Hhost_2 to : 
+
+
+From host Hhost_39 to : 
+
+
+From host Hhost_72 to : 
+
+
+From host Hhost_31 to : 
+
+
+From host Hhost_58 to : 
+
+
+From host Hhost_20 to : 
+
+
+From host Hhost_62 to : 
+
+
+From host Hhost_69 to : 
+
+
+From host Hhost_74 to : 
+
+
+From host Hhost_89 to : 
+
+
+From host Hhost_52 to : 
+
+
+From host Hhost_55 to : 
+
+
+From host Hhost_5 to : 
+
+
+From host Hhost_23 to : 
+
+
+From host Hhost_101 to : 
+
+
+From host Hhost_25 to : 
+
+
+From host Hhost_82 to : 
+
+
+From host Hhost_73 to : 
+
+
+From host Hhost_70 to : 
+
+
+From host Hhost_13 to : 
+
+
+From host Hhost_32 to : 
+
+
+From host Hhost_30 to : 
+
+
+From host Hhost_65 to : 
+
+
+From host Hhost_63 to : 
+
+
+From host Hhost_46 to : 
+
+
+From host Hhost_75 to : 
+
+
+From host Hhost_95 to : 
+
+
+From host Hhost_96 to : 
+
+
+From host Hhost_64 to : 
+
+
+From host Hhost_93 to : 
+
+
+From host Hhost_56 to : 
+
+
+From host Hhost_91 to : 
+
+
+
+
+Probabilities of direct transmittor to each sampled host: 
+
+To host Hhost_1 from : 
+Unsampled 1.0, 
+
+To host Hhost_10 from : 
+Hhost_1 1.0, 
+
+To host Hhost_33 from : 
+Hhost_1 1.0, 
+
+To host Hhost_40 from : 
+Hhost_1 0.8641975308641975, Hhost_33 0.04938271604938271, Hhost_61 0.08641975308641975, 
+
+To host Hhost_61 from : 
+Hhost_1 0.654320987654321, Hhost_40 0.345679012345679, 
+
+To host Hhost_4 from : 
+Hhost_40 0.7530864197530864, Hhost_61 0.13580246913580246, Hhost_90 0.1111111111111111, 
+
+To host Hhost_90 from : 
+Hhost_40 0.5061728395061729, Hhost_61 0.037037037037037035, Hhost_4 0.43209876543209874, Hhost_18 0.024691358024691357, 
+
+To host Hhost_18 from : 
+Hhost_40 0.024691358024691357, Hhost_4 0.1728395061728395, Hhost_90 0.8024691358024691, 
+
+To host Hhost_77 from : 
+Hhost_90 0.024691358024691357, Hhost_18 0.9753086419753086, 
+
+To host Hhost_38 from : 
+Hhost_18 1.0, 
+
+To host Hhost_12 from : 
+Hhost_18 1.0, 
+
+To host Hhost_27 from : 
+Hhost_18 0.9382716049382716, Hhost_12 0.06172839506172839, 
+
+To host Hhost_97 from : 
+Hhost_27 0.7407407407407407, Hhost_16 0.25925925925925924, 
+
+To host Hhost_16 from : 
+Hhost_27 0.6419753086419753, Hhost_97 0.35802469135802467, 
+
+To host Hhost_88 from : 
+Hhost_18 0.7407407407407407, Hhost_16 0.25925925925925924, 
+
+To host Hhost_3 from : 
+Hhost_16 0.1728395061728395, Hhost_88 0.8024691358024691, Hhost_98 0.024691358024691357, 
+
+To host Hhost_92 from : 
+Hhost_97 0.38271604938271603, Hhost_3 0.6172839506172839, 
+
+To host Hhost_8 from : 
+Hhost_3 0.9382716049382716, Hhost_92 0.012345679012345678, Hhost_94 0.037037037037037035, Hhost_98 0.012345679012345678, 
+
+To host Hhost_94 from : 
+Hhost_3 0.5308641975308642, Hhost_8 0.4691358024691358, 
+
+To host Hhost_98 from : 
+Hhost_88 0.14814814814814814, Hhost_3 0.8024691358024691, Hhost_8 0.012345679012345678, Hhost_29 0.037037037037037035, 
+
+To host Hhost_29 from : 
+Hhost_88 0.012345679012345678, Hhost_3 0.024691358024691357, Hhost_98 0.9629629629629629, 
+
+To host Hhost_66 from : 
+Hhost_3 0.38271604938271603, Hhost_8 0.4567901234567901, Hhost_94 0.16049382716049382, 
+
+To host Hhost_57 from : 
+Hhost_3 0.7407407407407407, Hhost_94 0.25925925925925924, 
+
+To host Hhost_86 from : 
+Hhost_97 0.345679012345679, Hhost_3 0.6419753086419753, Hhost_92 0.012345679012345678, 
+
+To host Hhost_83 from : 
+Hhost_3 0.5679012345679012, Hhost_66 0.24691358024691357, Hhost_57 0.14814814814814814, Hhost_42 0.037037037037037035, 
+
+To host Hhost_42 from : 
+Hhost_66 0.037037037037037035, Hhost_83 0.9629629629629629, 
+
+To host Hhost_87 from : 
+Hhost_3 0.25925925925925924, Hhost_86 0.1728395061728395, Hhost_83 0.04938271604938271, Hhost_24 0.2962962962962963, Hhost_6 0.2222222222222222, 
+
+To host Hhost_24 from : 
+Hhost_86 0.5802469135802469, Hhost_87 0.3950617283950617, Hhost_6 0.024691358024691357, 
+
+To host Hhost_6 from : 
+Hhost_86 0.3333333333333333, Hhost_87 0.037037037037037035, Hhost_24 0.6296296296296297, 
+
+To host Hhost_15 from : 
+Hhost_3 0.9629629629629629, Hhost_59 0.037037037037037035, 
+
+To host Hhost_37 from : 
+Hhost_15 0.3333333333333333, Hhost_9 0.24691358024691357, Hhost_41 0.35802469135802467, Hhost_50 0.06172839506172839, 
+
+To host Hhost_9 from : 
+Hhost_15 0.41975308641975306, Hhost_37 0.2345679012345679, Hhost_41 0.12345679012345678, Hhost_50 0.2222222222222222, 
+
+To host Hhost_36 from : 
+Hhost_37 0.37037037037037035, Hhost_41 0.6296296296296297, 
+
+To host Hhost_41 from : 
+Hhost_15 0.024691358024691357, Hhost_37 0.3333333333333333, Hhost_9 0.20987654320987653, Hhost_36 0.30864197530864196, Hhost_50 0.12345679012345678, 
+
+To host Hhost_53 from : 
+Hhost_9 0.024691358024691357, Hhost_41 0.6296296296296297, Hhost_59 0.012345679012345678, Hhost_47 0.19753086419753085, Hhost_2 0.13580246913580246, 
+
+To host Hhost_50 from : 
+Hhost_6 0.06172839506172839, Hhost_15 0.5679012345679012, Hhost_59 0.37037037037037035, 
+
+To host Hhost_59 from : 
+Hhost_3 0.07407407407407407, Hhost_86 0.012345679012345678, Hhost_6 0.25925925925925924, Hhost_15 0.06172839506172839, Hhost_50 0.5925925925925926, 
+
+To host Hhost_17 from : 
+Hhost_3 0.4691358024691358, Hhost_15 0.1728395061728395, Hhost_50 0.35802469135802467, 
+
+To host Hhost_7 from : 
+Hhost_3 0.9135802469135802, Hhost_17 0.08641975308641975, 
+
+To host Hhost_67 from : 
+Hhost_3 0.691358024691358, Hhost_15 0.30864197530864196, 
+
+To host Hhost_28 from : 
+Hhost_3 0.1111111111111111, Hhost_7 0.8888888888888888, 
+
+To host Hhost_68 from : 
+Hhost_3 0.5432098765432098, Hhost_80 0.4444444444444444, Hhost_60 0.012345679012345678, 
+
+To host Hhost_76 from : 
+Hhost_3 0.6666666666666666, Hhost_15 0.06172839506172839, Hhost_17 0.2716049382716049, 
+
+To host Hhost_80 from : 
+Hhost_3 0.41975308641975306, Hhost_68 0.04938271604938271, Hhost_76 0.32098765432098764, Hhost_60 0.20987654320987653, 
+
+To host Hhost_47 from : 
+Hhost_3 0.012345679012345678, Hhost_68 0.08641975308641975, Hhost_80 0.7160493827160493, Hhost_60 0.18518518518518517, 
+
+To host Hhost_60 from : 
+Hhost_3 0.5925925925925926, Hhost_68 0.1111111111111111, Hhost_47 0.2962962962962963, 
+
+To host Hhost_49 from : 
+Hhost_3 0.037037037037037035, Hhost_67 0.7283950617283951, Hhost_68 0.13580246913580246, Hhost_60 0.09876543209876543, 
+
+To host Hhost_85 from : 
+Hhost_3 1.0, 
+
+To host Hhost_100 from : 
+Hhost_3 0.6666666666666666, Hhost_72 0.09876543209876543, Hhost_58 0.2345679012345679, 
+
+To host Hhost_2 from : 
+Hhost_3 0.012345679012345678, Hhost_41 0.12345679012345678, Hhost_53 0.5679012345679012, Hhost_47 0.2222222222222222, Hhost_60 0.07407407407407407, 
+
+To host Hhost_39 from : 
+Hhost_53 0.5308641975308642, Hhost_2 0.4691358024691358, 
+
+To host Hhost_72 from : 
+Hhost_3 0.691358024691358, Hhost_68 0.18518518518518517, Hhost_80 0.037037037037037035, Hhost_100 0.07407407407407407, Hhost_31 0.012345679012345678, 
+
+To host Hhost_31 from : 
+Hhost_72 0.7283950617283951, Hhost_58 0.2716049382716049, 
+
+To host Hhost_58 from : 
+Hhost_3 0.2345679012345679, Hhost_100 0.024691358024691357, Hhost_72 0.14814814814814814, Hhost_31 0.4074074074074074, Hhost_52 0.18518518518518517, 
+
+To host Hhost_20 from : 
+Hhost_72 0.037037037037037035, Hhost_62 0.3950617283950617, Hhost_69 0.3950617283950617, Hhost_74 0.012345679012345678, Hhost_52 0.06172839506172839, Hhost_5 0.024691358024691357, Hhost_23 0.04938271604938271, Hhost_101 0.024691358024691357, 
+
+To host Hhost_62 from : 
+Hhost_31 0.024691358024691357, Hhost_58 0.654320987654321, Hhost_20 0.1111111111111111, Hhost_69 0.037037037037037035, Hhost_74 0.037037037037037035, Hhost_52 0.13580246913580246, 
+
+To host Hhost_69 from : 
+Hhost_58 0.06172839506172839, Hhost_20 0.3333333333333333, Hhost_62 0.6049382716049383, 
+
+To host Hhost_74 from : 
+Hhost_72 0.06172839506172839, Hhost_31 0.4444444444444444, Hhost_58 0.09876543209876543, Hhost_20 0.012345679012345678, Hhost_89 0.024691358024691357, Hhost_52 0.3333333333333333, Hhost_55 0.024691358024691357, 
+
+To host Hhost_89 from : 
+Hhost_31 0.1728395061728395, Hhost_74 0.6172839506172839, Hhost_52 0.06172839506172839, Hhost_55 0.14814814814814814, 
+
+To host Hhost_52 from : 
+Hhost_41 0.4444444444444444, Hhost_53 0.012345679012345678, Hhost_72 0.024691358024691357, Hhost_31 0.18518518518518517, Hhost_58 0.14814814814814814, Hhost_20 0.037037037037037035, Hhost_62 0.037037037037037035, Hhost_74 0.09876543209876543, Hhost_89 0.012345679012345678, 
+
+To host Hhost_55 from : 
+Hhost_74 0.1111111111111111, Hhost_89 0.8518518518518519, Hhost_52 0.037037037037037035, 
+
+To host Hhost_5 from : 
+Hhost_20 0.9012345679012346, Hhost_62 0.09876543209876543, 
+
+To host Hhost_23 from : 
+Hhost_20 0.9259259259259259, Hhost_5 0.07407407407407407, 
+
+To host Hhost_101 from : 
+Hhost_20 0.8888888888888888, Hhost_62 0.037037037037037035, Hhost_5 0.07407407407407407, 
+
+To host Hhost_25 from : 
+Hhost_20 0.30864197530864196, Hhost_101 0.41975308641975306, Hhost_82 0.2716049382716049, 
+
+To host Hhost_82 from : 
+Hhost_20 0.37037037037037035, Hhost_25 0.6296296296296297, 
+
+To host Hhost_73 from : 
+Hhost_20 0.2345679012345679, Hhost_89 0.5432098765432098, Hhost_82 0.024691358024691357, Hhost_70 0.19753086419753085, 
+
+To host Hhost_70 from : 
+Hhost_20 0.012345679012345678, Hhost_89 0.18518518518518517, Hhost_73 0.8024691358024691, 
+
+To host Hhost_13 from : 
+Hhost_73 0.13580246913580246, Hhost_70 0.8641975308641975, 
+
+To host Hhost_32 from : 
+Hhost_20 0.49382716049382713, Hhost_82 0.30864197530864196, Hhost_65 0.19753086419753085, 
+
+To host Hhost_30 from : 
+Hhost_20 0.08641975308641975, Hhost_82 0.024691358024691357, Hhost_65 0.8888888888888888, 
+
+To host Hhost_65 from : 
+Hhost_20 0.43209876543209874, Hhost_82 0.19753086419753085, Hhost_32 0.37037037037037035, 
+
+To host Hhost_63 from : 
+Hhost_65 1.0, 
+
+To host Hhost_46 from : 
+Hhost_65 1.0, 
+
+To host Hhost_75 from : 
+Hhost_70 0.6049382716049383, Hhost_65 0.2222222222222222, Hhost_46 0.1728395061728395, 
+
+To host Hhost_95 from : 
+Hhost_46 1.0, 
+
+To host Hhost_96 from : 
+Hhost_46 1.0, 
+
+To host Hhost_64 from : 
+Hhost_46 0.1728395061728395, Hhost_93 0.8271604938271605, 
+
+To host Hhost_93 from : 
+Hhost_46 0.8271604938271605, Hhost_64 0.1728395061728395, 
+
+To host Hhost_56 from : 
+Hhost_20 0.08641975308641975, Hhost_65 0.8765432098765432, Hhost_91 0.037037037037037035, 
+
+To host Hhost_91 from : 
+Hhost_65 0.037037037037037035, Hhost_56 0.9629629629629629, 
+
+
+
