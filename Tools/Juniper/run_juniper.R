@@ -9,7 +9,7 @@ if (length(args) != 4) {
 input_dir <- args[1]
 output_dir <- args[2]
 mut_rate <- as.numeric(args[3])
-job_id <- args[4]
+job_id <- as.integer(args[4])
 
 if (!dir.exists(input_dir)) {
   stop("Input directory does not exist: ", input_dir)
