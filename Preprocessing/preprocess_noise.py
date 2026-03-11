@@ -81,7 +81,7 @@ def main(input_root, output_root, threshold, copy_data=False):
 
             epidata = outbreak_folder / f"epidata_{idx}.csv"
             sampledata = outbreak_folder / f"sample_data_{idx}.csv"
-	        ref_fasta = outbreak_folder / "ref_seq.fasta"
+            ref_fasta = outbreak_folder / "ref_seq.fasta"
 
             if epidata.exists():
                 shutil.copy2(epidata, new_outbreak_folder / epidata.name)
