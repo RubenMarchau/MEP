@@ -81,12 +81,17 @@ def main(input_root, output_root, threshold, copy_data=False):
 
             epidata = outbreak_folder / f"epidata_{idx}.csv"
             sampledata = outbreak_folder / f"sample_data_{idx}.csv"
+	    ref_fasta = outbreak_folder / "ref_seq.fasta"
 
             if epidata.exists():
                 shutil.copy2(epidata, new_outbreak_folder / epidata.name)
 
             if sampledata.exists():
                 shutil.copy2(sampledata, new_outbreak_folder / sampledata.name)
+
+            if ref_fasta.exists():
+                shutil.copy2(ref_fasta, new_outbreak_folder / ref_fasta.name)
+
 
         print(f"Processed outbreak {idx}")
 
