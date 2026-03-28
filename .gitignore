@@ -16,7 +16,6 @@ __pycache__/
 Thumbs.db
 
 outbreak*/
-*.fasta
 *.log
 *.xml
 *.trees
