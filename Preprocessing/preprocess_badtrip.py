@@ -96,7 +96,7 @@ def create_inputdata(outbreak_folder):
             f.write("\t".join(row) + "\n")
 
 
-def create_inputEpiData(outbreak_folder):
+def create_inputEpiData(outbreak_folder, time_data=None):
 
     epi_file = list(outbreak_folder.glob("*epidata*.csv") )
 
@@ -116,19 +116,23 @@ def create_inputEpiData(outbreak_folder):
     with open(outfile, "w") as f:
         for i, row in epi_data.iterrows():
             host_label = f"host_{row['inf.ID']}"
-            inf_time = int(row["inf.times"])
-            rec_time = int(row["rec.times"])
+
+            if time_data is not None:
+                inf_time, _, rec_time = time_data
+            else:
+                inf_time = int(row["inf.times"])
+                rec_time = int(row["rec.times"])
 
             f.write(f"{host_label}\t{inf_time}\t{rec_time}\n")
 
 
-def create_sample_data(outbreak_folder):
+def create_sample_data(outbreak_folder, time_data=None):
 
     sample_file = list(outbreak_folder.glob("*sample_data*.csv"))
 
     if len(sample_file) != 1:
         raise FileNotFoundError("Expected exactly one sample_data CSV")
-    
+
     sample_path = sample_file[0]
 
     sample_data = pd.read_csv(sample_path)
@@ -143,12 +147,17 @@ def create_sample_data(outbreak_folder):
         for _, row in sample_data.iterrows():
             host = f"host_{int(row['pID'])}"
             sample = f"S_host{int(row['pID'])}"
-            time = int(row["sampletimes"])
+
+            if time_data is not None:
+                _, sample_time, _ = time_data
+                time = sample_time
+            else:
+                time = int(row["sampletimes"])
 
             f.write(f"{host}\t{sample}\t{time}\n")
 
 
-def main(input_path):
+def main(input_path, time_data=None):
 
     base_dir = Path(input_path).resolve()
 
@@ -164,16 +173,23 @@ def main(input_path):
 
         create_inputdata(outbreak_folder)
 
-        create_inputEpiData(outbreak_folder)
+        create_inputEpiData(outbreak_folder, time_data)
 
-        create_sample_data(outbreak_folder)
+        create_sample_data(outbreak_folder, time_data)
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
+    if len(sys.argv) not in [2, 5]:
         sys.exit(
             "Usage:\n"
-            "  python preprocess_badtrip.py /path/to/test_sim"
+            "  python preprocess_badtrip.py /path/to/test_sim [inf sample rem]"
         )
 
-    main(sys.argv[1])
+    input_path = sys.argv[1]
+
+    if len(sys.argv) == 5:
+        time_data = [float(sys.argv[2]), float(sys.argv[3]), float(sys.argv[4])]
+    else:
+        time_data = None
+
+    main(input_path, time_data)
