@@ -6,9 +6,20 @@ from Bio import SeqIO
 import numpy as np
 from itertools import combinations
 import time
+import sys
+
+# --- input argument ---
+if len(sys.argv) < 2:
+    print("Usage: python nucleotide_diversity.py <SIM_DIR>")
+    sys.exit(1)
+
+path = sys.argv[1]
+main_directory = Path(path)
+
+print(f"Using simulation directory: {main_directory}")
+
 
 # --- SETTINGS ---
-path = "tudelft.nl/staff-umbrella/OutbreakReconstruction/Simulation/mut_5/"   # <-- CHANGE THIS
 muts = ["1e_03", "5e_04", "1e_04", "5e_05", "1e_05", "5e_06", "1e_06"]
 
 # --- START TIMER ---
