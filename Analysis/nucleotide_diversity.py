@@ -20,7 +20,9 @@ print(f"Using simulation directory: {main_directory}")
 
 
 # --- SETTINGS ---
-muts = ["1e_03", "5e_04", "1e_04", "5e_05", "1e_05", "5e_06", "1e_06"]
+# muts = ["1e_03", "5e_04", "1e_04", "5e_05", "1e_05", "5e_06", "1e_06"]
+muts = [3, 4, 5, 6]
+bots = [1, 2, 5, 10, 20, 50]
 
 # --- START TIMER ---
 start_time = time.time()
@@ -29,69 +31,74 @@ main_directory = Path(path)
 
 pi_per_outbreak = defaultdict(list)
 
-for i in muts:
-    current_folder = f"sim_2_{i}"
-    sim_dir = main_directory / current_folder
+for m in muts:
+    for b in bots:
+            
+        if b == 10:
+            sim_dir = main_directory / f"mut_5/sim_2_1e_0{m}"
+        else:
+            sim_dir = main_directory / f"bot_{m}/bot_size_{b}"
 
-    if not sim_dir.exists():
-        print(f"[SKIP] {sim_dir} does not exist")
-        continue
-
-    print(f"\n=== Processing {sim_dir.name} ===")
-
-    for outbreak_dir in sorted(sim_dir.iterdir()):
-        if not outbreak_dir.is_dir():
+        if not sim_dir.exists():
+            print(f"[SKIP] {sim_dir} does not exist")
             continue
 
-        outbreak_pi_values = []
+        print(f"\n=== Processing {sim_dir.name} ===")
 
-        for file in outbreak_dir.iterdir():
-            if "outbreak" not in file.name:
+        for outbreak_dir in sorted(sim_dir.iterdir()):
+            if not outbreak_dir.is_dir():
                 continue
 
-            hosts = defaultdict(list)
+            outbreak_pi_values = []
 
-            for record in SeqIO.parse(file, "fasta"):
-                title = record.id
-                seq = str(record.seq)
-
-                host = title.split("_")[0]
-                _, freq = title.split("freq")
-                freq = float(freq)
-
-                hosts[host].append((seq, freq))
-
-            for host, hap_data in hosts.items():
-
-                n = len(hap_data)
-                if n < 2:
+            for file in outbreak_dir.iterdir():
+                if "outbreak" not in file.name:
                     continue
 
-                # normalize frequencies
-                total_freq = sum(f for _, f in hap_data)
-                hap_data = [(seq, f / total_freq) for seq, f in hap_data]
+                hosts = defaultdict(list)
 
-                # convert sequences once (speed-up)
-                seq_arrays = [
-                    (np.frombuffer(seq.encode(), dtype='S1'), f)
-                    for seq, f in hap_data
-                ]
+                for record in SeqIO.parse(file, "fasta"):
+                    title = record.id
+                    seq = str(record.seq)
 
-                pi_sum = 0.0
+                    host = title.split("_")[0]
+                    _, freq = title.split("freq")
+                    freq = float(freq)
 
-                for (arr_i, f_i), (arr_j, f_j) in combinations(seq_arrays, 2):
-                    diff = np.mean(arr_i != arr_j)
-                    pi_sum += 2 * f_i * f_j * diff
+                    hosts[host].append((seq, freq))
 
-                pi_host = (n / (n - 1)) * pi_sum
-                outbreak_pi_values.append(pi_host)
+                for host, hap_data in hosts.items():
 
-        if outbreak_pi_values:
-            pi_per_outbreak[current_folder].append(np.mean(outbreak_pi_values))
+                    n = len(hap_data)
+                    if n < 2:
+                        continue
+
+                    # normalize frequencies
+                    total_freq = sum(f for _, f in hap_data)
+                    hap_data = [(seq, f / total_freq) for seq, f in hap_data]
+
+                    # convert sequences once (speed-up)
+                    seq_arrays = [
+                        (np.frombuffer(seq.encode(), dtype='S1'), f)
+                        for seq, f in hap_data
+                    ]
+
+                    pi_sum = 0.0
+
+                    for (arr_i, f_i), (arr_j, f_j) in combinations(seq_arrays, 2):
+                        diff = np.mean(arr_i != arr_j)
+                        pi_sum += 2 * f_i * f_j * diff
+
+                    pi_host = (n / (n - 1)) * pi_sum
+                    outbreak_pi_values.append(pi_host)
+
+            if outbreak_pi_values:
+                pi_per_outbreak[(m, b)].append(np.mean(outbreak_pi_values))
 
 # --- FINAL OUTPUT ---
-print("\n=== Results ===")
-for mut, vals in pi_per_outbreak.items():
-    print(f"{mut}: mean={np.mean(vals):.6f}, std={np.std(vals):.6f}")
+print("\n=== Results (mutation, bottleneck) ===")
+for key, vals in sorted(pi_per_outbreak.items()):
+    m, b = key
+    print(f"(mut={m}, bot={b}): mean={np.mean(vals):.6f}, std={np.std(vals):.6f}")
 
 print("\nTotal runtime:", time.time() - start_time, "seconds")
