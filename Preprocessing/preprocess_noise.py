@@ -177,6 +177,7 @@ def sim_sequencing_erros(input_path, output_path, error_rate):
         freq = float(id.split("freq")[-1])
 
         seq_error_rate = error_rate*(1+alpha*np.sqrt(f_min/freq))
+        seq_error_rate = error_rate
         seq_list = list(seq)
 
         for i, nuc in enumerate(seq_list):
